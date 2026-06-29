@@ -1,0 +1,10 @@
+{
+  "Header": {
+    "jewelry": "Bijoux",
+    "atelier": "Atelier",
+    "bespoke": "Sur Mesure",
+    "maison": "Maison",
+    "contact": "Contact",
+    "account": "Compte"
+  }
+}
