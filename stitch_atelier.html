@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Atelier | AURELIA GOLD</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#e6e2d9",
+                        "surface-container-low": "#faf2ed",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#1d1b18",
+                        "surface-dim": "#e0d9d4",
+                        "on-secondary-fixed-variant": "#494642",
+                        "tertiary": "#605e58",
+                        "on-tertiary-fixed-variant": "#484740",
+                        "outline": "#7f7667",
+                        "inverse-surface": "#33302d",
+                        "surface": "#fff8f4",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#e5dfd9",
+                        "on-tertiary-container": "#31302a",
+                        "on-primary-fixed-variant": "#5d4200",
+                        "on-background": "#1e1b19",
+                        "secondary": "#615e5a",
+                        "on-secondary-container": "#66625e",
+                        "on-primary-fixed": "#261900",
+                        "primary": "#785a16",
+                        "primary-container": "#b6924a",
+                        "on-surface-variant": "#4e4638",
+                        "inverse-primary": "#e9c174",
+                        "surface-tint": "#785a16",
+                        "tertiary-fixed-dim": "#c9c6be",
+                        "primary-fixed": "#ffdea4",
+                        "surface-bright": "#fff8f4",
+                        "secondary-fixed": "#e8e1dc",
+                        "surface-container-high": "#eee7e2",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#402c00",
+                        "surface-container-highest": "#e8e1dd",
+                        "on-tertiary-fixed": "#1c1c16",
+                        "background": "#fff8f4",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#e9c174",
+                        "on-surface": "#1e1b19",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#cbc5c0",
+                        "outline-variant": "#d1c5b3",
+                        "tertiary-container": "#9a978f",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#f4ece8",
+                        "surface-variant": "#e8e1dd",
+                        "inverse-on-surface": "#f7efeb",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "section-gap": "120px",
+                        "unit": "8px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["EB Garamond"],
+                        "headline-md": ["EB Garamond"],
+                        "display-lg": ["EB Garamond"],
+                        "body-md": ["Manrope"],
+                        "label-md": ["Manrope"],
+                        "display-lg-mobile": ["EB Garamond"],
+                        "body-lg": ["Manrope"],
+                        "label-caps": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.15em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface w-full top-0 sticky border-b border-outline-variant/30 z-50">
+<nav class="flex justify-between items-center px-margin-desktop py-6 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-12">
+<a class="font-headline-md text-headline-md tracking-widest text-on-surface dark:text-on-surface uppercase" href="#">AURELIA GOLD</a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed hover:text-on-surface transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Collections</a>
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed hover:text-on-surface transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Bespoke</a>
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed hover:text-on-surface transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Engagement</a>
+<a class="font-label-caps text-label-caps text-on-surface dark:text-on-surface border-b border-on-surface pb-1 cursor-pointer active:opacity-70" href="#">Atelier</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-secondary hover:text-on-surface transition-colors">search</button>
+<button class="material-symbols-outlined text-secondary hover:text-on-surface transition-colors">person</button>
+<button class="material-symbols-outlined text-secondary hover:text-on-surface transition-colors">shopping_bag</button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section: The Atelier Essence -->
+<section class="relative h-[819px] flex flex-col items-center justify-center text-center px-margin-mobile">
+<div class="absolute inset-0 z-0 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center scale-105 transition-transform duration-[10s] ease-linear brightness-[0.85]" data-alt="A high-resolution, editorial close-up of a master goldsmith's hands meticulously working with raw 24-karat gold. The setting is a dimly lit, high-end atelier with warm ambient lighting reflecting off polished gold surfaces. The image focuses on the tactile texture of the metal and the precision of the artisan's tools. The aesthetic is one of quiet luxury, minimalism, and timeless craftsmanship, dominated by warm ivory and rich gold tones." id="hero-image" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCz03iGkZFQw9utJlaixOEyCoryqxDgj1S8rmujnEVWSNgv8z3u79CfxU1dymiuiHKVXke6ocySYA96kPFtxbLVCRRMa3N8sbE_wDLguULUSgOvKIyK-XCYoGYWr2xxXBYPxEqATS2I8VZuiLMGj9yQPObI1PeA4U2C_9T9Cyvr2Xpi0howWmaf1neZjFaAbXdeVVzcRM-MfEz5x2iaaYF0K8uONyj-Npsiw9fHfNJqoJ9G7w2WLmOARprQDyKIxe22jKEBQUCYZ6r4')"></div>
+</div>
+<div class="relative z-10 text-white max-w-3xl">
+<span class="font-label-caps text-label-caps tracking-[0.3em] mb-6 block uppercase">The Inner Sanctum</span>
+<h1 class="font-display-lg text-display-lg mb-8 italic">The Atelier</h1>
+<p class="font-body-lg text-body-lg text-surface-container-low/90 leading-relaxed max-w-xl mx-auto">
+                    Where raw element meets enduring artistry. A deep dive into the silent dialogue between the artisan and the gold.
+                </p>
+</div>
+</section>
+<!-- The Ethics of Gold Section -->
+<section class="py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-5 reveal">
+<span class="font-label-caps text-label-caps text-primary mb-4 block uppercase">Ethical Provenance</span>
+<h2 class="font-headline-md text-headline-md mb-8">The Ethics of Gold</h2>
+<div class="space-y-6 text-on-surface-variant">
+<p class="font-body-md text-body-md">
+                            Our commitment to responsible sourcing is absolute. Every grain of gold processed in the Aurelia Gold atelier is tracked from origin to final polish, ensuring environmental integrity and humanitarian respect.
+                        </p>
+<p class="font-body-md text-body-md">
+                            We partner exclusively with mines that adhere to the highest standards of ecological preservation, utilizing artisanal techniques that minimize ground disruption and eliminate toxic leaching.
+                        </p>
+<button class="mt-8 px-8 py-4 bg-on-background text-white font-label-caps text-label-caps hover:bg-primary transition-colors duration-300 uppercase">
+                            Sustainability Report
+                        </button>
+</div>
+</div>
+<div class="lg:col-start-7 lg:col-span-6 reveal">
+<div class="aspect-[4/5] bg-surface-container-high relative">
+<img class="w-full h-full object-cover" data-alt="A minimalist and clean macro photograph of raw gold nuggets resting on a white marble slab. The lighting is bright and high-key, emphasizing the natural, unrefined texture of the ethically sourced gold. The composition is spacious and airy, reflecting a quiet luxury aesthetic with sharp focus and subtle shadows. The overall mood is pure, honest, and high-fashion editorial." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJts2mU3Wdc36eYLg35Q_9sThA90jQVpE24ZliVf4BJWQdyk28CUCCX3T7kv826YVegT4bqqTsiGVMInNeBTKT2Ee0GZYMMsm5eW2DyDpu_RyyqeZHi1bGzelW-5_dwfwudVIiUXdOvGwkxEEJN1nWmTPwLu03cuMPaMmNiRqcLQoOMxhCM_M1KBrkfl6p8XIe_D2-rt7VYMnbc8xTYvv0g65SsmTAmcZz-0A1mfp9SNDgfK29iTi_uq3-69dv2Y7hguSmD0pxpdN1"/>
+<div class="absolute -bottom-12 -left-12 hidden lg:block w-48 h-48 border border-outline-variant/30 p-2 bg-surface">
+<img class="w-full h-full object-cover" data-alt="A close-up shot of a small certificate of authenticity with fine typography, resting on a textured linen background. The lighting is soft and natural, emphasizing the document's premium quality. The colors are neutral and understated, fitting the brand's aesthetic of permanent and quiet elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDxEv7DVGwYlizPZQM0zvNzVIGhfz8i-67IWEIXfqVsoQsllMyscDC6Uuf9BUgEtojlZFp75pLpMzc3nChwlWK_1KaVxt1qklr4VDNEVUZLQ5GaaPcbgS9nh_7gQP6U626HGmaempYCds2ncThCz22h4Qz2zDZA8qZyDXWVD9sJNViMYnGW6HVRPjjvQxFGaCPLsEvEgfQHNKLVBly4SitoX-VFo_iNXJBH0UPqrg1voJOiW1nllCrC-bUsxygcrr0-EWw6zwfuN0V"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Master's Hand Section (Asymmetric Bento-like Layout) -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-24 reveal">
+<span class="font-label-caps text-label-caps text-primary mb-4 block uppercase">Human Alchemy</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6 italic">The Master's Hand</h2>
+<p class="font-body-md text-body-md max-w-2xl mx-auto text-on-surface-variant">
+                        Behind every curve of an Aurelia Gold piece lies the expertise of an artisan who has spent decades perfecting the manipulation of light and metal.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-start">
+<!-- Artisan Profile 1 -->
+<div class="space-y-6 reveal">
+<div class="aspect-square bg-surface-dim overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A portrait of an elderly master goldsmith in a dusty, sunlit workshop in Florence. He is wearing a dark apron and focusing intently on a small piece of jewelry through a jeweler's loupe. The scene is atmospheric with visible dust motes in the light beams, creating a sense of history and deep-rooted craftsmanship. The lighting is warm and dramatic, highlighting the character in his hands and face." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxcW3WlX5rJslP9VGigZg_3QFxsO1GcckIS-j0wfaOEy88EDKpXJ25UR80VSF6rZ1n-gNuV-wHbHbOcLjtJmg109Z9hEUchadVk86gJ48zW4ANEEeAV0INZeQYo_pB69OAlhpOdasrJ-XjvZuRUZR2Ir6UE3_KvYuTWYxv8ljNx3Mqq4fg_8oeIC8zgm8RQGXZehuYSfqQ7fiTkS7fRQUHYq3meYADWFdOy3BYzFD71r11noUk_6niQwgwxwm_onuvULMxiiUx1jDI"/>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm">Lorenzo Valli</h3>
+<p class="font-label-caps text-label-caps text-primary mt-1 uppercase">Master Goldsmith, 34 Years</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4 leading-relaxed">
+                                Specializing in ancient granulation techniques, Lorenzo bridges the gap between Etruscan heritage and modern minimalist form.
+                            </p>
+</div>
+</div>
+<!-- Large Center Feature (Image Only) -->
+<div class="lg:row-span-2 hidden lg:block reveal">
+<div class="h-full bg-surface-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A high-fidelity editorial shot of liquid gold being poured into a casting mold. The molten metal glows with an intense heat, creating sparks and a sense of raw energy. The surrounding environment is dark and industrial but refined, emphasizing the dramatic transformation from liquid to solid art. The style is cinematic and prestigious, with deep shadows and vibrant gold highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDee6G5alFYDRn8vdpa16847zVYWh3WA5E-83ufNDWwUYPkVODlvghe8mSr0vtUQkeuCsd3QDSoyrVAhNWgy5A2bPJpUHTvc2xPNC7Ugg82wyE1lq3UQLT95adHlNsK9reoG5c_vh5Uk_2AFgvxw8C-pQIS9TBl1_ID016wecxnetoiXEty_WfE_de96Ce3UrWdvOIwzwXeoAB_UAYFV8Ie6WmDe8VnxyEvxwt-CrU38XRPNgAbYNrglYxaJ3XZNNS-BGtVuZ-YTAat"/>
+</div>
+</div>
+<!-- Artisan Profile 2 -->
+<div class="space-y-6 reveal lg:mt-24">
+<div class="aspect-square bg-surface-dim overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A portrait of a young female artisan with focused expression, working at a modern jeweler's bench. She is using a fine laser welder on a delicate gold band. The setting is clean, bright, and organized, reflecting the intersection of tradition and modern technology. The lighting is cool and precise, emphasizing the contemporary side of the atelier's craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx5hv0u-n_VCaczlbfBeipQzhU5hrwkaSq083-GigHhZNv2mJniJUn374b9ObkgfNu8UQIlB3DPUK8O4AV2dB4XUL5T2Dl_kWU99lkarIgu2IjUTS6CpCKlG_9V__A4fCROhVRuKa4UtsqEMPp4DlDFHA8kNlXJlx8Nk01t2zsbD31mVAxDxnobscNQvyyKNt6LweE_zwy6i5xtpB6twKq6_oQWKvKtNcFVIKzQJTzLaVIIl6_lDeJxiuhDERTqgkBOV6K1x3qBuB6"/>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm">Elena Roux</h3>
+<p class="font-label-caps text-label-caps text-primary mt-1 uppercase">Lead Designer &amp; Setter</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4 leading-relaxed">
+                                Elena's eye for tension and balance ensures that every gemstone is held with a structural integrity that appears effortless.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- A Legacy of Purity Section -->
+<section class="py-section-gap px-margin-desktop overflow-hidden">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col lg:flex-row gap-gutter">
+<div class="lg:w-1/2 reveal">
+<div class="w-full h-[600px] bg-cover bg-center" data-alt="An abstract macro image of textured gold surface, showing the subtle ripples and imperfections of hand-beaten metal. The lighting creates a play of highlights and shadows across the surface, making the gold feel incredibly tactile and solid. The color palette is restricted to shades of warm gold and deep charcoal shadows, embodying the brand's 'Legacy of Purity' theme." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDMjalEdLaUXDijQMhKnS4gRutYxnOnzC0rDfycoEsoSsCOW1xnHOcZvgFVUnLoFPv3LnJ9i0ruDuDmag9FYQJbn5RIFVyjS6GciZuXfJJST7HufWdPmt9WiAccPjc_hgbSIgiJQvYHmBWxqQ0G99ElKSxpcNrbUY-J7HlfVgH4SytRL7zFMfI4ITKC0sY_IYhp1TlY4UNAoe7gSdVxhNOtfhmuGPUd4JKJHd9DU7dVmqW_xzdTfVE2YzW7za7oNFg6a-gvOIN37fXq')"></div>
+</div>
+<div class="lg:w-1/2 flex flex-col justify-center lg:pl-16 reveal">
+<span class="font-label-caps text-label-caps text-primary mb-4 block uppercase">The Hallmark</span>
+<h2 class="font-headline-md text-headline-md mb-8">A Legacy of Purity</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 leading-relaxed">
+                            Each creation is stamped with the Aurelia Hallmark—a symbol recognized globally as a guarantee of 18k and 24k absolute purity. Our certification process involves triple-verification by independent assay offices.
+                        </p>
+<div class="grid grid-cols-2 gap-8 border-t border-outline-variant/30 pt-12">
+<div>
+<h4 class="font-label-caps text-label-caps text-on-surface mb-2 uppercase">100% Recycled</h4>
+<p class="font-body-md text-body-md text-secondary">Reducing carbon footprint by 98% compared to traditional mining.</p>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-on-surface mb-2 uppercase">Independently Certified</h4>
+<p class="font-body-md text-body-md text-secondary">Verified by the Responsible Jewellery Council (RJC).</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="bg-on-background py-32 text-center reveal">
+<div class="max-w-xl mx-auto px-margin-mobile">
+<h2 class="font-headline-md text-headline-md text-white mb-8 italic">Experience the craft firsthand.</h2>
+<p class="font-body-md text-body-md text-surface-container-high/70 mb-12">
+                    Private consultations and atelier tours are available by invitation in our London and Florence houses.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a class="px-10 py-4 bg-white text-on-background font-label-caps text-label-caps hover:bg-primary-container transition-colors duration-300 uppercase" href="#">Request Invitation</a>
+<a class="px-10 py-4 border border-white text-white font-label-caps text-label-caps hover:bg-white hover:text-on-background transition-colors duration-300 uppercase" href="#">View Collections</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface dark:bg-surface w-full mt-section-gap border-t border-outline-variant/30">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter px-margin-desktop py-24 max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-2 lg:col-span-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface uppercase mb-8">AURELIA GOLD</h3>
+<p class="font-body-md text-body-md text-secondary dark:text-secondary-fixed max-w-xs">
+                    Curating the world's finest gold through responsible alchemy and timeless design.
+                </p>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-on-surface mb-6 uppercase">Collections</h4>
+<ul class="space-y-4 font-body-md text-body-md text-secondary dark:text-secondary-fixed">
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Iconic Rings</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">The 24K Series</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Bridal Atelier</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Rare Finds</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-on-surface mb-6 uppercase">House</h4>
+<ul class="space-y-4 font-body-md text-body-md text-secondary dark:text-secondary-fixed">
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Our Story</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">The Atelier</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Sourcing Ethics</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Journal</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps text-on-surface mb-6 uppercase">Assistance</h4>
+<ul class="space-y-4 font-body-md text-body-md text-secondary dark:text-secondary-fixed">
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Care Guide</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Shipping</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Concierge</a></li>
+<li><a class="hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="px-margin-desktop py-12 border-t border-outline-variant/10 max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<span class="font-body-md text-body-md text-secondary dark:text-secondary-fixed opacity-60">© 2024 AURELIA GOLD. ALL RIGHTS RESERVED.</span>
+<div class="flex gap-8">
+<a class="text-secondary hover:text-on-surface" href="#"><span class="font-label-caps text-label-caps uppercase">Instagram</span></a>
+<a class="text-secondary hover:text-on-surface" href="#"><span class="font-label-caps text-label-caps uppercase">Pinterest</span></a>
+<a class="text-secondary hover:text-on-surface" href="#"><span class="font-label-caps text-label-caps uppercase">YouTube</span></a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll reveal animation
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Parallax effect for hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroImage = document.getElementById('hero-image');
+            if (heroImage) {
+                heroImage.style.transform = `translateY(${scrolled * 0.3}px) scale(1.1)`;
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,667 @@
+{
+  "cohesion": {
+    "0": 0.10037878787878787,
+    "1": 0.10080645161290322,
+    "2": 0.1380952380952381,
+    "3": 0.09523809523809523,
+    "4": 0.1,
+    "5": 0.17647058823529413,
+    "6": 0.11764705882352941,
+    "7": 0.13333333333333333,
+    "8": 0.2222222222222222,
+    "9": 0.25,
+    "10": 0.4666666666666667,
+    "11": 0.3333333333333333,
+    "12": 0.3333333333333333,
+    "13": 0.5,
+    "14": 0.4,
+    "15": 0.4,
+    "16": 0.4,
+    "17": 0.4,
+    "18": 0.6,
+    "19": 0.5,
+    "20": 0.5,
+    "21": 0.5,
+    "22": 0.6666666666666666,
+    "23": 0.6666666666666666,
+    "24": 0.6666666666666666,
+    "25": 0.6666666666666666,
+    "26": 0.5,
+    "27": 0.5,
+    "28": 0.6666666666666666,
+    "29": 0.6666666666666666,
+    "30": 0.6666666666666666,
+    "31": 0.6666666666666666,
+    "32": 0.6666666666666666,
+    "33": 0.6666666666666666,
+    "34": 0.6666666666666666,
+    "35": 0.6666666666666666,
+    "36": 0.6666666666666666,
+    "37": 1.0,
+    "38": 1.0,
+    "39": 1.0,
+    "40": 1.0,
+    "41": 1.0,
+    "42": 1.0,
+    "43": 1.0,
+    "44": 1.0,
+    "45": 1.0,
+    "46": 1.0,
+    "47": 1.0,
+    "48": 1.0,
+    "49": 1.0,
+    "50": 1.0,
+    "51": 1.0,
+    "52": 1.0,
+    "53": 1.0,
+    "54": 1.0,
+    "55": 1.0,
+    "56": 1.0,
+    "57": 1.0,
+    "58": 1.0,
+    "59": 1.0,
+    "60": 1.0,
+    "61": 1.0,
+    "62": 1.0,
+    "63": 1.0,
+    "64": 1.0,
+    "65": 1.0,
+    "66": 1.0
+  },
+  "communities": {
+    "0": [
+      "actions_order_createorder",
+      "app_layout",
+      "app_layout_metadata",
+      "app_layout_rootlayout",
+      "cart_actions_placeorder",
+      "cart_page",
+      "cart_page_cartpage",
+      "checkout_page",
+      "checkout_page_checkoutpage",
+      "layout_carticon",
+      "layout_carticon_carticon",
+      "layout_footer",
+      "layout_footer_footer",
+      "layout_header",
+      "layout_header_header",
+      "layout_wishlisticon",
+      "layout_wishlisticon_wishlisticon",
+      "slug_addtocartbutton",
+      "slug_addtocartbutton_addtocartbutton",
+      "slug_addtocartbutton_addtocartbuttonprops",
+      "src_app_wishlist_page_tsx_wishlist_page",
+      "store_cart",
+      "store_cart_cartitem",
+      "store_cart_cartstate",
+      "store_cart_usecartstore",
+      "store_wishlist",
+      "store_wishlist_usewishliststore",
+      "store_wishlist_wishlistitem",
+      "store_wishlist_wishliststate",
+      "ui_wishlistbutton",
+      "ui_wishlistbutton_wishlistbutton",
+      "ui_wishlistbutton_wishlistbuttonprops",
+      "wishlist_page_wishlistpage"
+    ],
+    "1": [
+      "actions_order",
+      "actions_order_getallordersadmin",
+      "actions_order_getuserorders",
+      "actions_order_updateorderstatus",
+      "admin_layout",
+      "admin_layout_adminlayout",
+      "app_sitemap",
+      "app_sitemap_sitemap",
+      "cart_actions",
+      "consultations_page_dashboardconsultationspage",
+      "dashboard_page",
+      "dashboard_page_dashboardpage",
+      "lib_auth",
+      "lib_auth_authoptions",
+      "lib_prisma",
+      "lib_prisma_prismaclientsingleton",
+      "nextauth_route",
+      "nextauth_route_handler",
+      "orders_orderstatusselect",
+      "orders_orderstatusselect_orderstatusselect",
+      "orders_orderstatusselect_status_options",
+      "orders_orderstatusselect_statuscolors",
+      "orders_page",
+      "orders_page_adminorderspage",
+      "orders_page_status_options",
+      "orders_page_statuscolors",
+      "profile_page",
+      "profile_page_dashboardprofilepage",
+      "src_app_dashboard_consultations_page_tsx_consultations_page",
+      "webhook_route",
+      "webhook_route_post",
+      "webhook_route_stripe"
+    ],
+    "2": [
+      "actions_product",
+      "actions_product_createproduct",
+      "actions_product_getallcategories",
+      "actions_product_getproductbyid",
+      "actions_product_getproductbyslug",
+      "actions_product_getproducts",
+      "actions_product_submitproductaction",
+      "actions_product_updateproduct",
+      "new_page",
+      "new_page_newproductpage",
+      "shop_page",
+      "shop_page_metadata",
+      "shop_page_shoppage",
+      "shop_shopfilters",
+      "shop_shopfilters_shopfilters",
+      "slug_page",
+      "slug_page_generatemetadata",
+      "slug_page_productpage",
+      "ui_productcard",
+      "ui_productcard_productcard",
+      "ui_productcard_productcardprops"
+    ],
+    "3": [
+      "package",
+      "package_devdependencies",
+      "package_devdependencies_babel_plugin_react_compiler",
+      "package_devdependencies_eslint",
+      "package_devdependencies_eslint_config_next",
+      "package_devdependencies_prisma",
+      "package_devdependencies_tailwindcss",
+      "package_devdependencies_tailwindcss_postcss",
+      "package_devdependencies_types_bcryptjs",
+      "package_devdependencies_types_node",
+      "package_devdependencies_types_react",
+      "package_devdependencies_types_react_dom",
+      "package_devdependencies_typescript",
+      "package_name",
+      "package_private",
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_dev",
+      "package_scripts_lint",
+      "package_scripts_start",
+      "package_version"
+    ],
+    "4": [
+      "tsconfig",
+      "tsconfig_compileroptions",
+      "tsconfig_compileroptions_allowjs",
+      "tsconfig_compileroptions_esmoduleinterop",
+      "tsconfig_compileroptions_incremental",
+      "tsconfig_compileroptions_isolatedmodules",
+      "tsconfig_compileroptions_jsx",
+      "tsconfig_compileroptions_lib",
+      "tsconfig_compileroptions_module",
+      "tsconfig_compileroptions_moduleresolution",
+      "tsconfig_compileroptions_noemit",
+      "tsconfig_compileroptions_paths",
+      "tsconfig_compileroptions_plugins",
+      "tsconfig_compileroptions_resolvejsonmodule",
+      "tsconfig_compileroptions_skiplibcheck",
+      "tsconfig_compileroptions_strict",
+      "tsconfig_compileroptions_target",
+      "tsconfig_exclude",
+      "tsconfig_include",
+      "tsconfig_paths"
+    ],
+    "5": [
+      "actions_consultation",
+      "actions_consultation_getallconsultationsadmin",
+      "actions_consultation_submitconsultation",
+      "actions_consultation_updateconsultationstatus",
+      "actions_product_deleteproduct",
+      "actions_product_getallproductsadmin",
+      "admin_page",
+      "admin_page_admindashboard",
+      "consultation_page",
+      "consultation_page_consultationpage",
+      "consultations_page_adminconsultationspage",
+      "consultations_page_statuscolors",
+      "products_deletebutton",
+      "products_deletebutton_deletebutton",
+      "products_page",
+      "products_page_adminproductspage",
+      "products_page_deleteaction",
+      "src_app_admin_consultations_page_tsx_consultations_page"
+    ],
+    "6": [
+      "stitch_home_bayed_dev",
+      "stitch_home_custom_incubation",
+      "stitch_home_mobile_apps",
+      "stitch_home_saas_solutions",
+      "stitch_home_software_craftsmanship",
+      "stitch_home_websites",
+      "stitch_portfolio_aether_capital",
+      "stitch_portfolio_bayed_dev_portfolio",
+      "stitch_portfolio_luxe_ecom",
+      "stitch_portfolio_pulse_fitness",
+      "stitch_portfolio_secure_flow",
+      "stitch_portfolio_vortex_analytics",
+      "stitch_process_deployment",
+      "stitch_process_design",
+      "stitch_process_development",
+      "stitch_process_discovery",
+      "stitch_process_incubator_process"
+    ],
+    "7": [
+      "package_dependencies",
+      "package_dependencies_auth_prisma_adapter",
+      "package_dependencies_bcryptjs",
+      "package_dependencies_libsql_client",
+      "package_dependencies_next",
+      "package_dependencies_next_auth",
+      "package_dependencies_prisma_adapter_libsql",
+      "package_dependencies_prisma_client",
+      "package_dependencies_react",
+      "package_dependencies_react_dom",
+      "package_dependencies_sonner",
+      "package_dependencies_stripe",
+      "package_dependencies_stripe_react_stripe_js",
+      "package_dependencies_stripe_stripe_js",
+      "package_dependencies_zustand"
+    ],
+    "8": [
+      "prisma_seed",
+      "prisma_seed_adapter",
+      "prisma_seed_bcrypt",
+      "prisma_seed_dbpath",
+      "prisma_seed_path",
+      "prisma_seed_prisma",
+      "prisma_seed_prismaclient",
+      "prisma_seed_prismalibsql",
+      "prisma_seed_seed"
+    ],
+    "9": [
+      "16f634755b934020ac014bb886479860_artisan_process",
+      "16f634755b934020ac014bb886479860_consultation_form",
+      "16f634755b934020ac014bb886479860_custom_jewelry_consultation",
+      "stitch_atelier_aurelia_atelier",
+      "stitch_atelier_elena_roux",
+      "stitch_atelier_ethics_of_gold",
+      "stitch_atelier_lorenzo_valli",
+      "stitch_atelier_responsible_jewellery_council"
+    ],
+    "10": [
+      "public_globe_globe",
+      "public_globe_globe_icon",
+      "public_globe_globe_svg",
+      "public_globe_latitude_bands",
+      "public_globe_meridians",
+      "public_globe_web_internet"
+    ],
+    "11": [
+      "stitch_about_bayed_about",
+      "stitch_about_clean_first_philosophy",
+      "stitch_about_curators",
+      "stitch_careers_bayed_careers",
+      "stitch_careers_egg_projects",
+      "stitch_careers_open_roles"
+    ],
+    "12": [
+      "stitch_dashboard_aurelia_gold",
+      "stitch_dashboard_customer_dashboard",
+      "stitch_dashboard_eleanor_vance",
+      "stitch_dashboard_latest_order",
+      "stitch_dashboard_market_monitoring",
+      "stitch_dashboard_saved_collection"
+    ],
+    "13": [
+      "actions_user",
+      "actions_user_getuserprofile",
+      "actions_user_registeruser",
+      "login_page",
+      "login_page_loginpage"
+    ],
+    "14": [
+      "build_next_app",
+      "build_next_app_fs",
+      "build_next_app_globalcolors",
+      "build_next_app_globalfonts",
+      "build_next_app_routes"
+    ],
+    "15": [
+      "extract2",
+      "extract2_config",
+      "extract2_fs",
+      "extract2_html",
+      "extract2_match"
+    ],
+    "16": [
+      "extract_config",
+      "extract_fs",
+      "extract_html",
+      "extract_js_extract",
+      "extract_match"
+    ],
+    "17": [
+      "generate_theme",
+      "generate_theme_config",
+      "generate_theme_fs",
+      "generate_theme_html",
+      "generate_theme_match"
+    ],
+    "18": [
+      "public_window_content_pane",
+      "public_window_control_dots",
+      "public_window_gray_fill",
+      "public_window_window_frame",
+      "public_window_window_icon"
+    ],
+    "19": [
+      "4dbcdea34c5b429d8f93be6e6e7cc6cb_aurelia_sovereign_bar",
+      "4dbcdea34c5b429d8f93be6e6e7cc6cb_payment_method",
+      "4dbcdea34c5b429d8f93be6e6e7cc6cb_secure_checkout",
+      "real_checkout_secure_checkout"
+    ],
+    "20": [
+      "51f162ed93474571ac5df222ec969139_buy_back_guarantee",
+      "51f162ed93474571ac5df222ec969139_investment_gold",
+      "51f162ed93474571ac5df222ec969139_live_market_reference",
+      "51f162ed93474571ac5df222ec969139_vaulted_storage"
+    ],
+    "21": [
+      "convert",
+      "convert_converttojsx",
+      "convert_files",
+      "convert_fs"
+    ],
+    "22": [
+      "fetch_stitch",
+      "fetch_stitch_fs",
+      "fetch_stitch_main",
+      "fetch_stitch_mcpcall"
+    ],
+    "23": [
+      "new_actions",
+      "new_actions_submitproductaction",
+      "new_newproductform",
+      "new_newproductform_newproductform"
+    ],
+    "24": [
+      "public_file_document",
+      "public_file_folded_corner",
+      "public_file_svg_file_icon",
+      "public_file_text_lines"
+    ],
+    "25": [
+      "public_vercel_brand",
+      "public_vercel_logo",
+      "public_vercel_svg",
+      "public_vercel_triangle"
+    ],
+    "26": [
+      "stitch_contact_new_concierge",
+      "stitch_contact_new_mayfair_house",
+      "stitch_contact_new_personal_inquiry",
+      "stitch_contact_new_place_vendome"
+    ],
+    "27": [
+      "types_next_auth_d",
+      "types_next_auth_d_jwt",
+      "types_next_auth_d_session",
+      "types_next_auth_d_user"
+    ],
+    "28": [
+      "2bc695c11204442f982c5b16fd1e3662_customer_dashboard",
+      "2bc695c11204442f982c5b16fd1e3662_eleanor_vance",
+      "2bc695c11204442f982c5b16fd1e3662_market_monitoring"
+    ],
+    "29": [
+      "5d7501c9bfe6428a8811129e0e4bc941_curated_categories",
+      "5d7501c9bfe6428a8811129e0e4bc941_homepage",
+      "real_home_aurelia_gold_home"
+    ],
+    "30": [
+      "5ee0672bd3bb4428a504c4fe19f707e5_product_details",
+      "5ee0672bd3bb4428a504c4fe19f707e5_sovereign_cuff",
+      "5ee0672bd3bb4428a504c4fe19f707e5_value_breakdown"
+    ],
+    "31": [
+      "atelier_page",
+      "atelier_page_atelierpage",
+      "atelier_page_metadata"
+    ],
+    "32": [
+      "contact_page",
+      "contact_page_contactpage",
+      "contact_page_metadata"
+    ],
+    "33": [
+      "create_checkout_session_route",
+      "create_checkout_session_route_post",
+      "create_checkout_session_route_stripe"
+    ],
+    "34": [
+      "e231d97ce0f54c5bbe0e7c363b6c1490_collection",
+      "e231d97ce0f54c5bbe0e7c363b6c1490_collection_products",
+      "real_shop_collection"
+    ],
+    "35": [
+      "src_proxy",
+      "src_proxy_config",
+      "src_proxy_proxy"
+    ],
+    "36": [
+      "stitch_homepage_aurelia_gold_homepage",
+      "stitch_shop_download_manifest",
+      "test_homepage_aurelia_gold_homepage"
+    ],
+    "37": [
+      "232e630c38f8463fb3ef198fd46e6499_aurelia_gold_home",
+      "232e630c38f8463fb3ef198fd46e6499_curated_selection"
+    ],
+    "38": [
+      "about_page",
+      "about_page_aboutpage"
+    ],
+    "39": [
+      "app_error",
+      "app_error_errorpage"
+    ],
+    "40": [
+      "app_loading",
+      "app_loading_loading"
+    ],
+    "41": [
+      "app_page",
+      "app_page_homepage"
+    ],
+    "42": [
+      "app_robots",
+      "app_robots_robots"
+    ],
+    "43": [
+      "eslint_config",
+      "eslint_config_eslintconfig"
+    ],
+    "44": [
+      "next_config",
+      "next_config_nextconfig"
+    ],
+    "45": [
+      "postcss_config",
+      "postcss_config_config"
+    ],
+    "46": [
+      "privacy_page",
+      "privacy_page_privacypage"
+    ],
+    "47": [
+      "public_next_nextjs",
+      "public_next_nextjs_logo"
+    ],
+    "48": [
+      "readme_nextjs_project",
+      "readme_vercel_deployment"
+    ],
+    "49": [
+      "returns_page",
+      "returns_page_returnspage"
+    ],
+    "50": [
+      "shipping_policy_page",
+      "shipping_policy_page_shippingpolicypage"
+    ],
+    "51": [
+      "size_guide_page",
+      "size_guide_page_sizeguidepage"
+    ],
+    "52": [
+      "src_app_dashboard_wishlist_page_tsx_wishlist_page",
+      "wishlist_page_dashboardwishlistredirect"
+    ],
+    "53": [
+      "stitch_contact_bayed_contact",
+      "stitch_contact_hello_bayed_dev"
+    ],
+    "54": [
+      "success_page",
+      "success_page_checkoutsuccesspage"
+    ],
+    "55": [
+      "terms_page",
+      "terms_page_termspage"
+    ],
+    "56": [
+      "atelier_extracted_empty_document"
+    ],
+    "57": [
+      "contact_extracted_empty_document"
+    ],
+    "58": [
+      "dashboard_extracted_empty_document"
+    ],
+    "59": [
+      "extract_py_extract"
+    ],
+    "60": [
+      "homepage_extracted_empty_document"
+    ],
+    "61": [
+      "prisma_config"
+    ],
+    "62": [
+      "stitch_atelier_html"
+    ],
+    "63": [
+      "stitch_checkout_empty_document"
+    ],
+    "64": [
+      "stitch_contact_new_html"
+    ],
+    "65": [
+      "stitch_dashboard_html"
+    ],
+    "66": [
+      "stitch_services_empty_file"
+    ]
+  },
+  "god_nodes": [
+    "tsconfig_compileroptions",
+    "store_cart_usecartstore",
+    "lib_auth_authoptions",
+    "store_wishlist_usewishliststore",
+    "stitch_home_bayed_dev",
+    "stitch_portfolio_bayed_dev_portfolio",
+    "package_scripts",
+    "actions_consultation_getallconsultationsadmin",
+    "actions_order_getallordersadmin",
+    "actions_product_getallproductsadmin"
+  ],
+  "surprises": [
+    {
+      "source": "Secure Checkout",
+      "target": "Secure Checkout",
+      "source_files": [
+        "real_checkout.html",
+        "4dbcdea34c5b429d8f93be6e6e7cc6cb.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "Aurelia Gold Home",
+      "target": "Homepage",
+      "source_files": [
+        "real_home.html",
+        "5d7501c9bfe6428a8811129e0e4bc941.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "The Collection",
+      "target": "The Collection",
+      "source_files": [
+        "real_shop.html",
+        "e231d97ce0f54c5bbe0e7c363b6c1490.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "Downloaded HTML Manifest",
+      "target": "Aurelia Gold Homepage",
+      "source_files": [
+        "stitch_shop.html",
+        "stitch_homepage.html"
+      ],
+      "confidence": "AMBIGUOUS",
+      "relation": "references",
+      "why": "ambiguous connection - not explicitly stated in source; connects across different repos/directories"
+    },
+    {
+      "source": "Artisan Process",
+      "target": "Aurelia Gold Atelier",
+      "source_files": [
+        "16f634755b934020ac014bb886479860.html",
+        "stitch_atelier.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    }
+  ],
+  "suggested_questions": [
+    {
+      "type": "ambiguous_edge",
+      "question": "What is the exact relationship between `Aurelia Gold Homepage` and `Downloaded HTML Manifest`?",
+      "why": "Edge tagged AMBIGUOUS (relation: references) - confidence is low."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `dependencies` connect `Community 7` to `Community 3`?",
+      "why": "High betweenness centrality (0.006) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `fs`, `routes`, `globalColors` to the rest of the system?",
+      "why": "166 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.10037878787878787 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.10080645161290322 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 2` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.1380952380952381 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 3` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AURELIA GOLD</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary": "#45655a",
+                      "secondary-fixed-dim": "#abcec1",
+                      "on-primary-fixed-variant": "#5d4200",
+                      "on-background": "#1d1b18",
+                      "on-surface": "#1d1b18",
+                      "background": "#fff8f3",
+                      "on-tertiary-fixed-variant": "#484740",
+                      "surface-bright": "#fff8f3",
+                      "primary-container": "#b6924a",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed": "#e6e2d9",
+                      "inverse-primary": "#e9c174",
+                      "on-primary-container": "#402c00",
+                      "error-container": "#ffdad6",
+                      "inverse-surface": "#33302d",
+                      "surface-container-highest": "#e8e1dc",
+                      "outline-variant": "#d1c5b3",
+                      "on-secondary-fixed": "#002019",
+                      "primary-fixed": "#ffdea4",
+                      "surface-container-low": "#f9f2ed",
+                      "on-tertiary-fixed": "#1c1c16",
+                      "surface": "#fff8f3",
+                      "surface-dim": "#dfd9d4",
+                      "on-primary-fixed": "#261900",
+                      "on-secondary-container": "#49695e",
+                      "on-tertiary-container": "#31302a",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#ede7e2",
+                      "tertiary": "#605e58",
+                      "tertiary-container": "#9a978f",
+                      "primary": "#785a16",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-tint": "#785a16",
+                      "outline": "#7f7667",
+                      "primary-fixed-dim": "#e9c174",
+                      "tertiary-fixed-dim": "#c9c6be",
+                      "on-secondary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "secondary-fixed": "#c7eadd",
+                      "surface-variant": "#e8e1dc",
+                      "on-secondary-fixed-variant": "#2d4d43",
+                      "secondary-container": "#c4e7da",
+                      "inverse-on-surface": "#f6f0ea",
+                      "on-error": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "on-surface-variant": "#4e4638",
+                      "surface-container": "#f3ede7"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "unit": "8px",
+                      "container-max": "1280px",
+                      "section-gap": "120px",
+                      "margin-desktop": "64px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "display-lg-mobile": [
+                              "EB Garamond"
+                      ],
+                      "body-md": [
+                              "Manrope"
+                      ],
+                      "headline-md": [
+                              "EB Garamond"
+                      ],
+                      "label-sm": [
+                              "Manrope"
+                      ],
+                      "display-lg": [
+                              "EB Garamond"
+                      ],
+                      "section-title": [
+                              "Manrope"
+                      ],
+                      "body-lg": [
+                              "Manrope"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "72px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "section-title": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.15em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        .whisper-shadow {
+            box-shadow: 0px 4px 20px rgba(25, 23, 20, 0.04);
+        }
+        .luxury-button {
+            transition: all 0.3s ease;
+        }
+        .luxury-button:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body class="antialiased font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-on-background docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline flat no shadows opacity-80 transition-opacity hover:opacity-100">
+<div class="flex flex-col w-full px-margin-desktop max-w-container-max mx-auto md:px-margin-desktop px-margin-mobile">
+<div class="flex items-center justify-between py-4">
+<!-- Brand Logo -->
+<a class="font-display-lg text-display-lg tracking-tighter text-primary dark:text-primary-fixed-dim md:text-display-lg text-display-lg-mobile" href="#">
+                    AURELIA GOLD
+                </a>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex items-center space-x-gutter">
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Shop</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Jewelry</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Gold Bars</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Gold Coins</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Wedding</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Custom Design</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Our Story</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center space-x-6 text-primary dark:text-primary-fixed-dim">
+<button class="hover:text-primary-container transition-all">
+<span class="material-symbols-outlined text-2xl">search</span>
+</button>
+<button class="hover:text-primary-container transition-all hidden md:block">
+<span class="material-symbols-outlined text-2xl">favorite</span>
+</button>
+<button class="hover:text-primary-container transition-all flex items-center space-x-2">
+<span class="font-body-md text-body-md uppercase tracking-widest hidden md:block">Bag</span>
+<span class="material-symbols-outlined text-2xl">shopping_bag</span>
+</button>
+<button class="hover:text-primary-container transition-all flex items-center space-x-2 hidden md:flex">
+<span class="font-body-md text-body-md uppercase tracking-widest">Account</span>
+</button>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden hover:text-primary-container transition-all">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- 1. Hero Section -->
+<section class="relative w-full h-[870px] flex items-center justify-center overflow-hidden bg-on-background">
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center bg-no-repeat w-full h-full opacity-60" data-alt="Macro photography of exquisite 24k gold jewelry reflecting warm, cinematic studio lighting against a pure black background. The focus is incredibly sharp on the texture of the gold, emphasizing its timeless craftsmanship and luxury appeal. The overall aesthetic is elegant, curatorial, and high-contrast, fitting a premium heritage brand." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDdycU6zH9iG8bTvufwnTcISfDptVs73aQRftjc0XvvIflvgPr3pmsg5kZ04h_dGHoW95wCWCgJ8eQDOvazAfIeDVHp88r2GfOfHBuSax7h5fwbu0v1tLcqpHKvPpAtFNqLi5IHyKnKp1kdDvHuB2q1HvrlaXib7J_ugdyRw2FDOiGbROVJZyMY2REaVG9YZZV9wEMvgo8jvmuWaGNwF8hzhv7cIgqn3gRsGLjGd8YCI2W8XLq1josWHuYV0jqvcM7bdbeVRvfPOYfy')"></div>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center px-margin-mobile md:px-margin-desktop max-w-[800px]">
+<p class="font-section-title text-section-title text-primary-fixed tracking-[0.2em] uppercase mb-4">CERTIFIED GOLD · TIMELESS CRAFT</p>
+<h1 class="font-display-lg text-display-lg md:text-display-lg text-display-lg-mobile text-on-primary mb-6 leading-tight">Gold Made to Last Generations</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant text-tertiary-fixed-dim mb-10 max-w-[600px] mx-auto">Discover certified gold, meticulously crafted to endure as both an exquisite adornment and a steadfast investment for your legacy.</p>
+<div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+<a class="luxury-button bg-primary text-on-primary px-8 py-4 rounded font-label-sm text-label-sm tracking-widest uppercase" href="#">Explore the Collection</a>
+<a class="luxury-button border border-outline-variant text-on-primary px-8 py-4 rounded font-label-sm text-label-sm tracking-widest uppercase hover:border-primary" href="#">Shop Investment Gold</a>
+</div>
+</div>
+</section>
+<!-- 2. Shop by Category (Bento Grid) -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">Curated Categories</h2>
+<div class="w-12 h-px bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-unit h-auto md:h-[600px]">
+<!-- Rings (Large, spans 2 rows if possible, handled by basic flex here for simplicity but bento feel) -->
+<div class="md:row-span-2 relative group overflow-hidden bg-surface-container-low min-h-[300px]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A solitary, minimalist gold ring resting on a textured, warm ivory stone pedestal. The lighting is soft and directional, creating a gentle shadow that emphasizes the ring's flawless curves. The composition is highly editorial, evoking a sense of quiet luxury and museum-quality presentation." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBqjeeEil4yH6x8j7Agu9FLrg9ih5t2LatTJSL4TJXyCVFSDV1apPvIx1RyPq2D1Pjl2uJ3XK1SfIkK-gFB_GHsEoT9XV7iFDoYbVRBGzPSuxTdmpC0E-RFK2M1sgXPhjOv7u-W8Fu8m955sj4fBXxUHs1jiaQ1_GM8W-Bylkn0yIs2591JDafnIyQZj0ePWMjOnuAzJz55yLP2QF09biMuIqQW6_7tbuSiQiniBKq4EQwMavAeeA5oeLQhSKCso7uJRDJRZyU7XBZI')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline-md text-headline-md text-on-primary mb-1">Rings</h3>
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-widest group-hover:underline">Explore</span>
+</div>
+</div>
+<!-- Necklaces -->
+<div class="relative group overflow-hidden bg-surface-container-low min-h-[250px]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A delicate gold chain necklace elegantly draped over a smooth, white marble surface. The lighting highlights the intricate links of the chain, creating a sparkling effect against the matte background. The aesthetic is sophisticated and serene, capturing the essence of modern classic minimalism." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDQ_vTjQYAQMSMcsQQrqv83pyHsUEneeN1PDOQTe4JysdAn2jNkLA0zk72sqk7swY9zejwYXg5zGUyQ9vbLG-pSuHW6vmpvEMJXxpVQOgjRFt7aCCXbJPXasLuA5zwUhMLGHxDVHhwZUMd5if5eUWJP-gT2GDw0KDPg5NiJ-8V8lcmr_u0SaqIL7mmqfi4F_9QHPIVAIVrkq0BQMge0vfkx8QxN-yXjjDCHZRQpcHu7Lqok262N-LD4jSc0xLtm25TPuQ9TM0Y1igP1')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline-md text-headline-md text-on-primary mb-1 text-2xl">Necklaces</h3>
+</div>
+</div>
+<!-- Gold Bars -->
+<div class="relative group overflow-hidden bg-surface-container-low min-h-[250px]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A stack of pristine 24k gold bars resting on a dark, polished mahogany desk. The lighting is dramatic, reflecting off the precise edges of the bullion, conveying immense value, stability, and high-net-worth investment focus." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCbYyh21PN-kq__h7ZX6F0DQNWdGsomlKdjVpmRNV8W2WdMGwzlrMOSqx80KMJH3GQqmjEZt2V0QzWMxK5UstOJWW1nRPWHHd1yopsmf4fMtM3HWHs53P9eSYAuVmq1l_xRAm1gTSje2EEEB1YyjW5Aonc13pjVE4gyjF0iHj8G7_uT6GhvrQ60s8lwFQuCnqw46iMSnCHWt-2VgarKshXP8ZASo1ehT4l84FpY_L73nVFYFTGFdngriIomUv_G7ZZqQIk9D_pAECWJ')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline-md text-headline-md text-on-primary mb-1 text-2xl">Gold Bars</h3>
+</div>
+</div>
+<!-- Bracelets -->
+<div class="relative group overflow-hidden bg-surface-container-low min-h-[250px]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A substantial, intricately woven gold bracelet displayed against a soft, cream-colored silk backdrop. The macro shot focuses on the craftsmanship of the weave, highlighting the heritage and artisanal quality of the piece." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCveMwU60COWF4S_oYXv_A0EPSoGfwxKL7B9_3yf_CH9rABAskLvyV3eiYOzCwjccy-dZGF5yIPd24yLlPAnsRnwx_a9wj5-4l8bkCiHPFsFIuFP8fGVt87Cs-keD1rTMBPVQobHQcVNBjPq45IrpHR-Ax25WTcEoY6CNal2fbhJr3wCKEEsz-JUWbB2kv1prGVHYx0e1nbfRDq4bwGTj4LAm6ShFsW4KiOPNp4cmip-FyPAqtWfsDc64oI23_J2ckjI4X6sL3dwyIR')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline-md text-headline-md text-on-primary mb-1 text-2xl">Bracelets</h3>
+</div>
+</div>
+<!-- Earrings -->
+<div class="relative group overflow-hidden bg-surface-container-low min-h-[250px]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A pair of elegant drop gold earrings suspended in mid-air against a warm ivory background. The lighting is airy and bright, emphasizing the lightweight yet luxurious nature of the earrings, creating a floating, curatorial visual effect." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCrKFU6IoPzCztorHDQdc-LoBUgX1yKKMbdVdAwkBwyCcU4YyJ6xMXLk8Jql9qGhg8apJCSgOmIQ9IQCzacJdol7AG6RFGtXe5_EnsVdvoz_sx8iEyVNdSaSEvJf_mEfj2PinHuxvgcj9FxWTt5yUUvt4VtGHLZQIJDXNW5Dz9XWXJ0Vua3HPtnRg0DX3NcsOJHUx6mwl2QqYJJfXqVRiID2W3M3RQaPNNZ1sUM68eTbva7pYD22yggioq_EEoPWSV76ORp0Vp3-xQV')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="font-headline-md text-headline-md text-on-primary mb-1 text-2xl">Earrings</h3>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface full-width py-section-gap">
+<div class="px-margin-desktop max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-2 md:grid-cols-5 gap-gutter">
+<!-- Brand Column -->
+<div class="col-span-2 md:col-span-1 mb-8 md:mb-0">
+<a class="font-headline-md text-headline-md text-primary mb-6 block" href="#">AURELIA GOLD</a>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 text-sm">Museum-quality craftsmanship meeting enduring investment value.</p>
+</div>
+<!-- Links -->
+<div>
+<h4 class="font-section-title text-section-title text-on-surface mb-6 uppercase tracking-widest">Shop</h4>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface-variant text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Jewelry</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Gold Bars</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Gold Coins</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-section-title text-section-title text-on-surface mb-6 uppercase tracking-widest">Services</h4>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface-variant text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Custom Design</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Valuation</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Secure Storage</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-section-title text-section-title text-on-surface mb-6 uppercase tracking-widest">Company</h4>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface-variant text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Our Story</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Craftsmanship</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Journal</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-section-title text-section-title text-on-surface mb-6 uppercase tracking-widest">Legal</h4>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface-variant text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center">
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">© 2024 Aurelia Gold International. All Rights Reserved.</p>
+<div class="flex space-x-4 mt-4 md:mt-0 text-on-surface-variant">
+<!-- Social Icons placeholders -->
+<span class="material-symbols-outlined hover:text-primary cursor-pointer">mail</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

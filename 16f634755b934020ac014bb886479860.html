@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Custom Jewelry Consultation - Aurelia Gold</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#45655a",
+                        "secondary-fixed-dim": "#abcec1",
+                        "on-primary-fixed-variant": "#5d4200",
+                        "on-background": "#1d1b18",
+                        "on-surface": "#1d1b18",
+                        "background": "#fff8f3",
+                        "on-tertiary-fixed-variant": "#484740",
+                        "surface-bright": "#fff8f3",
+                        "primary-container": "#b6924a",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#e6e2d9",
+                        "inverse-primary": "#e9c174",
+                        "on-primary-container": "#402c00",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#33302d",
+                        "surface-container-highest": "#e8e1dc",
+                        "outline-variant": "#d1c5b3",
+                        "on-secondary-fixed": "#002019",
+                        "primary-fixed": "#ffdea4",
+                        "surface-container-low": "#f9f2ed",
+                        "on-tertiary-fixed": "#1c1c16",
+                        "surface": "#fff8f3",
+                        "surface-dim": "#dfd9d4",
+                        "on-primary-fixed": "#261900",
+                        "on-secondary-container": "#49695e",
+                        "on-tertiary-container": "#31302a",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#ede7e2",
+                        "tertiary": "#605e58",
+                        "tertiary-container": "#9a978f",
+                        "primary": "#785a16",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#785a16",
+                        "outline": "#7f7667",
+                        "primary-fixed-dim": "#e9c174",
+                        "tertiary-fixed-dim": "#c9c6be",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#c7eadd",
+                        "surface-variant": "#e8e1dc",
+                        "on-secondary-fixed-variant": "#2d4d43",
+                        "secondary-container": "#c4e7da",
+                        "inverse-on-surface": "#f6f0ea",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#4e4638",
+                        "surface-container": "#f3ede7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "section-gap": "120px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["EB Garamond"],
+                        "body-md": ["Manrope"],
+                        "headline-md": ["EB Garamond"],
+                        "label-sm": ["Manrope"],
+                        "display-lg": ["EB Garamond"],
+                        "section-title": ["Manrope"],
+                        "body-lg": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "section-title": ["14px", {"lineHeight": "20px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .whisper-shadow {
+            box-shadow: 0px 4px 20px rgba(25, 23, 20, 0.04);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-surface border-b border-outline-variant docked full-width top-0 sticky z-50">
+<div class="flex flex-col w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-unit">
+<div class="flex justify-between items-center h-16">
+<!-- Mobile Menu Button -->
+<button class="md:hidden text-on-surface-variant hover:text-primary transition-colors duration-200">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<!-- Brand -->
+<a class="font-display-lg text-[24px] md:text-[32px] tracking-tighter text-primary" href="#">AURELIA GOLD</a>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex gap-gutter font-body-md text-label-sm uppercase tracking-widest">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Shop</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Jewelry</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Gold Bars</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Gold Coins</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Wedding</a>
+<a class="text-primary border-b-2 border-primary pb-1" href="#">Custom Design</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Our Story</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-unit md:gap-gutter">
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200 hidden md:block">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200 hidden md:block">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-sm uppercase tracking-widest hidden md:block" href="#">Account</a>
+<button class="bg-primary text-on-primary px-4 py-2 rounded uppercase tracking-widest text-label-sm hover:opacity-80 transition-opacity flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span class="hidden md:inline">Bag</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto text-center">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-6">Created for One Person Only</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-12">
+                Begin a collaborative journey with our master artisans to translate your vision into an enduring legacy of pure gold and meticulous craftsmanship.
+            </p>
+<div class="w-full h-[614px] md:h-[819px] bg-surface-container-high rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A macro, extremely detailed photograph of a master jeweler's hands working on a custom gold ring in a sunlit workshop. The aesthetic is museum-curatorial quiet luxury, with warm ivory tones and soft, diffused natural light highlighting the rich texture of the pure gold against dark, precise tools. High contrast, editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9kbZakTqpNHQfQckFO15WwlNXeskiV4dqDcqJmlVIgQyIGdRBsyLvjIv3Adlhb8j-ZRwqrnQQ0nbljp6YMLlyd9mA8CigARfWkb-TM89C2c0FZDq_-GPkHvmdHWZqf2wsJJ5DBTaCb3eurGuXkOyUMzZBP9XD2F_l-c4naYr-QwMPh6oC_AmGC1PWCNBTHEXL2DOmCeYeI1Ao8q4gsFf5oXjF0D14mYEJzp8g5pNmQtwujp_JypGALxDaeuvT5ohswRU-Z-jTjH5g"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+</section>
+<!-- The Process Section -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<h2 class="font-headline-md text-headline-md text-center mb-16">The Artisan Process</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Step 1 -->
+<div class="bg-surface rounded-lg p-8 whisper-shadow border border-outline-variant flex flex-col items-center text-center relative">
+<div class="text-primary-container text-[40px] mb-4 font-display-lg opacity-20 absolute top-4 left-6">01</div>
+<span class="material-symbols-outlined text-[32px] text-primary mb-6 mt-4">forum</span>
+<h3 class="font-section-title text-section-title uppercase tracking-widest mb-3">Consultation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">
+                            An intimate dialogue to understand your aesthetic, inspirations, and the narrative behind your desired piece.
+                        </p>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface rounded-lg p-8 whisper-shadow border border-outline-variant flex flex-col items-center text-center relative mt-0 md:mt-8">
+<div class="text-primary-container text-[40px] mb-4 font-display-lg opacity-20 absolute top-4 left-6">02</div>
+<span class="material-symbols-outlined text-[32px] text-primary mb-6 mt-4">design_services</span>
+<h3 class="font-section-title text-section-title uppercase tracking-widest mb-3">Concept &amp; Quotation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">
+                            Presentation of initial sketches, material selections, and a transparent investment quotation.
+                        </p>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface rounded-lg p-8 whisper-shadow border border-outline-variant flex flex-col items-center text-center relative mt-0 md:mt-16">
+<div class="text-primary-container text-[40px] mb-4 font-display-lg opacity-20 absolute top-4 left-6">03</div>
+<span class="material-symbols-outlined text-[32px] text-primary mb-6 mt-4">precision_manufacturing</span>
+<h3 class="font-section-title text-section-title uppercase tracking-widest mb-3">Crafting</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">
+                            Our master artisans bring the design to life over several weeks, employing heritage techniques.
+                        </p>
+</div>
+<!-- Step 4 -->
+<div class="bg-surface rounded-lg p-8 whisper-shadow border border-outline-variant flex flex-col items-center text-center relative mt-0 md:mt-24">
+<div class="text-primary-container text-[40px] mb-4 font-display-lg opacity-20 absolute top-4 left-6">04</div>
+<span class="material-symbols-outlined text-[32px] text-primary mb-6 mt-4">verified</span>
+<h3 class="font-section-title text-section-title uppercase tracking-widest mb-3">Certification</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">
+                            Final presentation of your bespoke creation alongside official documentation of authenticity.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Consultation Form & Calendar -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Editorial Image Side -->
+<div class="md:col-span-5 h-[400px] md:h-auto rounded-lg overflow-hidden sticky top-32">
+<img class="w-full h-full object-cover" data-alt="A vertical editorial composition showing a pristine white museum pedestal displaying scattered design sketches and a single raw gold nugget. The setting is minimalist, bathed in high-key soft light creating subtle whisper shadows on the warm ivory surface. Elegant, refined, and serene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwTKhT8jbh8aYuNJhIPwTEUEL0ASHfhK6tos6ah0o0Ty6hLe1KN1xc6ogsfV6eFCIQY1yeQhvQClkozRz7I1Wz354YTttLhTvXT9dtoGKe54upzCU6NJ9Xx-enbld7qcgQlojPYn0nxz-OvHfAeEBXM7G-8I_uOeufe_vMQJS-B2DoEXthKsa_75J95JM8RMu-HNOtt8VrHNbgqNDVO-69gI3--6uhpSa_z3xKaElI2o20L8EXOFlbjd8gZ6DJiYcnswMzV1pwvklN"/>
+</div>
+<!-- Form Side -->
+<div class="md:col-span-7 bg-surface p-8 md:p-12 whisper-shadow border border-outline-variant rounded-lg">
+<h2 class="font-headline-md text-headline-md mb-8">Request a Consultation</h2>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest mb-2 text-on-surface-variant">Full Name</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 font-body-md text-on-surface transition-colors" placeholder="Your name" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest mb-2 text-on-surface-variant">Email Address</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 font-body-md text-on-surface transition-colors" placeholder="your@email.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest mb-2 text-on-surface-variant">Phone Number</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 font-body-md text-on-surface transition-colors" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest mb-2 text-on-surface-variant">Preferred Contact</label>
+<select class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 font-body-md text-on-surface transition-colors">
+<option>Email</option>
+<option>Phone Call</option>
+<option>Video Call</option>
+<option>In-Boutique</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest mb-2 text-on-surface-variant">Jewelry Type</label>
+<select class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 font-body-md text-on-surface transition-colors">
+<option>Engagement Ring</option>
+<option>Wedding Band</option>
+<option>Necklace</option>
+<option>Bracelet</option>
+<option>Earrings</option>
+<option>Other</option>
+</select>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest mb-2 text-on-surface-variant">Budget Range</label>
+<select class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 font-body-md text-on-surface transition-colors">
+<option>$5,000 - $10,000</option>
+<option>$10,000 - $25,000</option>
+<option>$25,000 - $50,000</option>
+<option>$50,000+</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest mb-2 text-on-surface-variant">Inspiration &amp; Message</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-0 py-2 font-body-md text-on-surface transition-colors resize-none" placeholder="Tell us about the occasion and your vision..." rows="4"></textarea>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest mb-2 text-on-surface-variant">Upload Inspiration (Optional)</label>
+<div class="border border-dashed border-outline-variant p-6 text-center rounded hover:border-primary transition-colors cursor-pointer bg-surface-container-low/50">
+<span class="material-symbols-outlined text-outline mb-2 block">upload_file</span>
+<span class="font-body-md text-sm text-on-surface-variant">Drag and drop files here, or click to browse</span>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant">
+<h3 class="font-section-title text-section-title uppercase tracking-widest mb-6">Select Appointment Date</h3>
+<!-- Simplified Calendar UI -->
+<div class="bg-surface-container-lowest p-4 rounded border border-outline-variant">
+<div class="flex justify-between items-center mb-4">
+<button class="text-on-surface-variant hover:text-primary" type="button"><span class="material-symbols-outlined">chevron_left</span></button>
+<span class="font-body-md font-medium">November 2024</span>
+<button class="text-on-surface-variant hover:text-primary" type="button"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center font-label-sm text-on-surface-variant mb-2">
+<div>S</div><div>M</div><div>T</div><div>W</div><div>T</div><div>F</div><div>S</div>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center font-body-md">
+<!-- Empty days -->
+<div class="p-2 text-outline-variant">27</div><div class="p-2 text-outline-variant">28</div><div class="p-2 text-outline-variant">29</div><div class="p-2 text-outline-variant">30</div><div class="p-2 text-outline-variant">31</div>
+<!-- Active days -->
+<div class="p-2 hover:bg-surface-container cursor-pointer rounded">1</div>
+<div class="p-2 hover:bg-surface-container cursor-pointer rounded">2</div>
+<div class="p-2 hover:bg-surface-container cursor-pointer rounded">3</div>
+<div class="p-2 hover:bg-surface-container cursor-pointer rounded">4</div>
+<div class="p-2 bg-primary text-on-primary rounded cursor-pointer">5</div>
+<div class="p-2 hover:bg-surface-container cursor-pointer rounded">6</div>
+<div class="p-2 hover:bg-surface-container cursor-pointer rounded">7</div>
+<div class="p-2 hover:bg-surface-container cursor-pointer rounded">8</div>
+<div class="p-2 hover:bg-surface-container cursor-pointer rounded">9</div>
+<div class="p-2 hover:bg-surface-container cursor-pointer rounded">10</div>
+</div>
+</div>
+</div>
+<div class="pt-4">
+<button class="w-full bg-secondary text-on-primary font-section-title text-section-title uppercase tracking-widest py-4 rounded hover:bg-secondary/90 transition-colors" type="button">
+                                Submit Inquiry
+                            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant mt-24">
+<div class="grid grid-cols-2 md:grid-cols-5 gap-gutter py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-2 md:col-span-1 mb-8 md:mb-0">
+<div class="font-headline-md text-headline-md text-primary mb-4">AURELIA GOLD</div>
+<p class="font-body-md text-sm text-on-surface-variant">© 2024 Aurelia Gold International. All Rights Reserved.</p>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-section-title text-section-title uppercase tracking-widest text-on-surface mb-2">Shop</h4>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Shop</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Gold Bars</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Gold Coins</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-section-title text-section-title uppercase tracking-widest text-on-surface mb-2">Services</h4>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Services</a>
+<a class="font-body-md text-primary font-medium" href="#">Custom Design</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Wedding</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-section-title text-section-title uppercase tracking-widest text-on-surface mb-2">Support</h4>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Customer Care</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Contact Us</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-section-title text-section-title uppercase tracking-widest text-on-surface mb-2">About</h4>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Company</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Legal</a>
+</div>
+</div>
+</footer>
+</body></html>

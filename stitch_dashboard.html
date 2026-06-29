@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Customer Dashboard - Aurelia Gold</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#45655a",
+                        "secondary-fixed-dim": "#abcec1",
+                        "on-primary-fixed-variant": "#5d4200",
+                        "on-background": "#1d1b18",
+                        "on-surface": "#1d1b18",
+                        "background": "#fff8f3",
+                        "on-tertiary-fixed-variant": "#484740",
+                        "surface-bright": "#fff8f3",
+                        "primary-container": "#b6924a",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#e6e2d9",
+                        "inverse-primary": "#e9c174",
+                        "on-primary-container": "#402c00",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#33302d",
+                        "surface-container-highest": "#e8e1dc",
+                        "outline-variant": "#d1c5b3",
+                        "on-secondary-fixed": "#002019",
+                        "primary-fixed": "#ffdea4",
+                        "surface-container-low": "#f9f2ed",
+                        "on-tertiary-fixed": "#1c1c16",
+                        "surface": "#fff8f3",
+                        "surface-dim": "#dfd9d4",
+                        "on-primary-fixed": "#261900",
+                        "on-secondary-container": "#49695e",
+                        "on-tertiary-container": "#31302a",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#ede7e2",
+                        "tertiary": "#605e58",
+                        "tertiary-container": "#9a978f",
+                        "primary": "#785a16",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#785a16",
+                        "outline": "#7f7667",
+                        "primary-fixed-dim": "#e9c174",
+                        "tertiary-fixed-dim": "#c9c6be",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#c7eadd",
+                        "surface-variant": "#e8e1dc",
+                        "on-secondary-fixed-variant": "#2d4d43",
+                        "secondary-container": "#c4e7da",
+                        "inverse-on-surface": "#f6f0ea",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#4e4638",
+                        "surface-container": "#f3ede7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "section-gap": "120px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["EB Garamond"],
+                        "body-md": ["Manrope"],
+                        "headline-md": ["EB Garamond"],
+                        "label-sm": ["Manrope"],
+                        "display-lg": ["EB Garamond"],
+                        "section-title": ["Manrope"],
+                        "body-lg": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "section-title": ["14px", {"lineHeight": "20px", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "32px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .whisper-shadow {
+            box-shadow: 0px 4px 20px rgba(25, 23, 20, 0.04);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-on-background w-full sticky top-0 z-50 border-b border-outline-variant dark:border-outline">
+<div class="flex flex-col w-full px-margin-desktop max-w-container-max mx-auto py-unit">
+<!-- Top Row: Logo & Actions -->
+<div class="flex items-center justify-between w-full py-unit">
+<div class="flex items-center gap-gutter">
+<!-- Invisible spacer to balance right actions -->
+<div class="w-24 hidden md:block"></div>
+</div>
+<div class="font-display-lg text-display-lg tracking-tighter text-primary dark:text-primary-fixed-dim text-center uppercase">
+                    AURELIA GOLD
+                </div>
+<div class="flex items-center justify-end gap-gutter w-24">
+<button class="text-on-surface-variant hover:text-primary transition-all flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+<button class="text-primary border-b-2 border-primary pb-1 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined fill" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm uppercase hidden md:inline">Account</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+<span class="font-label-sm text-label-sm uppercase hidden md:inline">Bag</span>
+</button>
+</div>
+</div>
+<!-- Bottom Row: Navigation Links -->
+<nav class="hidden md:flex justify-center items-center gap-8 py-2 w-full font-body-md text-body-md uppercase tracking-widest">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Shop</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Jewelry</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Gold Bars</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Gold Coins</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Wedding</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Custom Design</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Our Story</a>
+</nav>
+</div>
+</header>
+<!-- Main Dashboard Container -->
+<main class="flex-1 w-full max-w-container-max mx-auto px-margin-desktop py-16 flex flex-col md:flex-row gap-section-gap">
+<!-- Side Navigation -->
+<aside class="w-full md:w-64 flex-shrink-0">
+<div class="sticky top-40 flex flex-col gap-8">
+<div class="px-4">
+<h2 class="font-headline-md text-headline-md text-on-background mb-1">Eleanor Vance</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-[0.15em]">Client ID: AG-84920</p>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-4 px-4 py-3 bg-surface-container-low text-primary border-l-2 border-primary font-section-title text-section-title uppercase transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+                        Overview
+                    </a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest hover:text-primary font-section-title text-section-title uppercase transition-colors border-l-2 border-transparent" href="#">
+<span class="material-symbols-outlined" data-icon="inventory_2">inventory_2</span>
+                        Recent Orders
+                    </a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest hover:text-primary font-section-title text-section-title uppercase transition-colors border-l-2 border-transparent" href="#">
+<span class="material-symbols-outlined" data-icon="local_shipping">local_shipping</span>
+                        Tracking
+                    </a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest hover:text-primary font-section-title text-section-title uppercase transition-colors border-l-2 border-transparent" href="#">
+<span class="material-symbols-outlined" data-icon="favorite_border">favorite_border</span>
+                        Saved Jewelry
+                    </a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest hover:text-primary font-section-title text-section-title uppercase transition-colors border-l-2 border-transparent" href="#">
+<span class="material-symbols-outlined" data-icon="notifications_active">notifications_active</span>
+                        Gold-Price Alerts
+                    </a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest hover:text-primary font-section-title text-section-title uppercase transition-colors border-l-2 border-transparent" href="#">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+                        Appointments
+                    </a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest hover:text-primary font-section-title text-section-title uppercase transition-colors border-l-2 border-transparent" href="#">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+                        Addresses
+                    </a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest hover:text-primary font-section-title text-section-title uppercase transition-colors border-l-2 border-transparent" href="#">
+<span class="material-symbols-outlined" data-icon="lock">lock</span>
+                        Security
+                    </a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-lowest hover:text-primary font-section-title text-section-title uppercase transition-colors border-l-2 border-transparent" href="#">
+<span class="material-symbols-outlined" data-icon="workspace_premium">workspace_premium</span>
+                        Certificates / Invoices
+                    </a>
+</nav>
+<div class="px-4 pt-8 border-t border-outline-variant">
+<button class="text-on-surface-variant hover:text-error transition-colors flex items-center gap-2 font-label-sm text-label-sm uppercase">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                        Sign Out
+                    </button>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col gap-12 min-w-0">
+<header class="flex justify-between items-end border-b border-outline-variant pb-6">
+<div>
+<h1 class="font-display-lg text-display-lg text-on-background leading-tight">Dashboard</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2">An overview of your recent acquisitions and market monitoring.</p>
+</div>
+</header>
+<!-- Top Grid: Orders & Market -->
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-8">
+<!-- Latest Order Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded p-8 whisper-shadow flex flex-col h-full group">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-section-title text-section-title uppercase text-on-surface-variant tracking-[0.15em]">Latest Order</h3>
+<a class="font-label-sm text-label-sm text-primary uppercase hover:underline decoration-primary-container underline-offset-4" href="#">View All</a>
+</div>
+<div class="flex flex-col sm:flex-row gap-6 flex-1">
+<div class="w-full sm:w-1/3 aspect-square bg-surface-container-low rounded overflow-hidden relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up, highly detailed product photography shot of a pristine, high-karat gold wedding band and a delicate diamond tennis bracelet resting on a textured ivory silk cloth. The lighting is soft, diffused, and studio-quality, emphasizing the flawless, gleaming surface of the gold and the quiet luxury of the museum-curatorial aesthetic. The color palette features warm, radiant gold tones against a bright, clean white and cream background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwR2kyQ3vcGdqcofOAqFS2WpOW7VcbwaoHAT6ShPvI_RosVeAKT_eB3wToSHSdem-T0WKfwaFu_0YKSSZR6ojonUX6CNoF8HQ-kA1kIJjBCAri1r22x8RvNyHfM1DUgzDPAZjNB2UdW4eJAYH4UTXCCl-oZvCcO4Y6HlvoLyKPbJZKG9G7E0qFyOkYIG5lral9f5U00sG4bNAVFE6kCMcD_cNLxu5SL0Eqc3UxIZwn74QalCXQSPwMgGOycui_JFZ-jK0oHytCZVyX"/>
+</div>
+<div class="flex flex-col justify-between flex-1 py-2">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-1 uppercase">Order #AG-10492</p>
+<h4 class="font-headline-md text-headline-md text-on-background mb-4">Aurelia Heritage Band</h4>
+<div class="flex items-center gap-3 mb-6">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="font-body-md text-body-md text-on-surface-variant">In Production - Handcrafting phase</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="w-full h-1 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary w-1/2 rounded-full"></div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>Placed</span>
+<span>Handcrafting</span>
+<span>Shipped</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Gold Price Alerts Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded p-8 whisper-shadow flex flex-col h-full">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-section-title text-section-title uppercase text-on-surface-variant tracking-[0.15em]">Market Monitoring</h3>
+<a class="font-label-sm text-label-sm text-primary uppercase hover:underline decoration-primary-container underline-offset-4" href="#">Manage Alerts</a>
+</div>
+<div class="mb-8">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase mb-2">Current Spot Price (24k / oz)</p>
+<div class="flex items-baseline gap-4">
+<span class="font-display-lg text-display-lg text-primary leading-none">$2,384.50</span>
+<span class="font-body-md text-body-md text-secondary flex items-center">
+<span class="material-symbols-outlined text-sm" data-icon="trending_up">trending_up</span>
+                                +1.2%
+                            </span>
+</div>
+</div>
+<div class="flex-1">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant uppercase border-b border-outline-variant pb-2 mb-4">Active Alerts</h4>
+<ul class="space-y-4">
+<li class="flex justify-between items-center p-4 bg-surface rounded border border-outline-variant/50 transition-colors hover:bg-surface-container-low">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="notifications_active">notifications_active</span>
+<span class="font-body-md text-body-md">Target: $2,400.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary uppercase bg-secondary-container px-3 py-1 rounded">Monitoring</span>
+</li>
+<li class="flex justify-between items-center p-4 bg-surface rounded border border-outline-variant/50 transition-colors hover:bg-surface-container-low">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+<span class="font-body-md text-body-md">Target: $2,350.00</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase bg-surface-container-high px-3 py-1 rounded">Triggered</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Curated Collection / Saved (Bento Layout) -->
+<section class="mt-8">
+<div class="flex justify-between items-end mb-8">
+<h3 class="font-headline-md text-headline-md text-on-background">Saved Collection</h3>
+<button class="font-section-title text-section-title uppercase tracking-[0.15em] text-primary border border-outline-variant px-6 py-3 rounded hover:border-primary transition-colors">View Curated Vault</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Item 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] w-full bg-surface-container-lowest overflow-hidden rounded mb-4 relative whisper-shadow">
+<div class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity z-10 pointer-events-none"></div>
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="A striking, editorial-style photograph of a minimalist 18k solid gold chain necklace laid elegantly against a smooth, matte white plaster surface. Soft, directional sunlight casts dramatic, delicate shadows, emphasizing the museum-curatorial aesthetic. The gold gleams with a quiet luxury, sharply contrasting the pristine, bright background. The composition is asymmetrical, modern, and highly sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIlzpyjrQN-ECci4EP53VoUkalpjVCD6mY3QQmO9LhECzulxj9NPoqKA-ajckJEjylsW_0DrM-GcIYa4JdZz3X199Jt6_o2mXaSOw_0CgKYhsWkj0Y9gpm85fG4otA6iL7GO6TLsU1qLKVtJWcOAjrlKNmNnxG0c6ZTuPoHeF86IqKjBuSpziEPj_2qj1pB7dUOX9visb8aHEuJiAM10gVLR-T1qPbrojGGqc-2JGV-nZVisDAwae3GJMWB-Be7F54So5a2Eu6ErhM"/>
+<button class="absolute top-4 right-4 z-20 text-on-surface-variant hover:text-primary transition-colors bg-surface-container-lowest/80 backdrop-blur-sm p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined fill text-primary" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-lg text-body-lg text-on-background group-hover:text-primary transition-colors">The Sovereign Chain</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">18k Yellow Gold</p>
+</div>
+<span class="font-body-md text-body-md text-on-background font-medium">$1,850</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] w-full bg-surface-container-lowest overflow-hidden rounded mb-4 relative whisper-shadow">
+<div class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity z-10 pointer-events-none"></div>
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="An exquisite, high-contrast macro photograph of pair of diamond and gold drop earrings standing vertically on a polished marble block. The lighting is extremely deliberate, highlighting the multifaceted diamonds and the warm luster of the gold setting. The background is a clean, warm ivory, creating a sense of a silent gallery space. The overall mood is one of timeless elegance and extreme precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY0K3bF6_izC8uHJOjOFI1amNmqXjsg_-7PyAUFdp0ifevD2shhSVyHj-M-ASBWjFVze6nl3uoZ_maf0SlPNEf-0iXEux6HgHkcPetu5JUhmxK3xIACK2-ylWcXrCma6mHb88mxcj2Q8w5gXNe8Rr5IL9MDSeJcTu-fR6HPoePRlfCE8i2P-1d_ELweD1_DR2PUvW0tGqH44xkCAHtSvl8j7Cn35omfVz2aN_0-RraDRcQryAmY6UXelr0pSM0B3XYvuoQp_B_SqYm"/>
+<button class="absolute top-4 right-4 z-20 text-on-surface-variant hover:text-primary transition-colors bg-surface-container-lowest/80 backdrop-blur-sm p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined fill text-primary" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-lg text-body-lg text-on-background group-hover:text-primary transition-colors">Lumina Drop Earrings</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">Platinum &amp; 18k Gold</p>
+</div>
+<span class="font-body-md text-body-md text-on-background font-medium">$4,200</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] w-full bg-surface-container-lowest overflow-hidden rounded mb-4 relative whisper-shadow">
+<div class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity z-10 pointer-events-none"></div>
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" data-alt="A curated, museum-style display featuring a solid 1oz pure gold minted bar resting perfectly centered on an off-white linen texture. The image utilizes a very shallow depth of field, bringing the intricate stamped details of the gold bar into sharp focus while the edges softly blur. The lighting is bright and airy, evoking a sense of stable wealth and modern classic minimalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8BwNBidK6ymtFq2Liud6aAn8mBlrGRqCMf7xzWwQE76W7mD6-PXuypCmHRs9zLFp3S_6sG5100A16ECoaqbOPmblwAoey9hvRKG6NHE7iYDQxQrwZ5-hCQB4G8B2RpQn9Kad1HzL_JRGtqq60gWKHChBXiGPcUVKqqBH0kYRnYG1bjOcQeg7TScM8flCxq-UBG14i8mBkePgfeVxZeQd2_684UcplUTj7xGzTIuNVrnCqAzhjGxL0G0Qgq48bm0NxzDq4lbb8zN7p"/>
+<button class="absolute top-4 right-4 z-20 text-on-surface-variant hover:text-primary transition-colors bg-surface-container-lowest/80 backdrop-blur-sm p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined fill text-primary" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-body-lg text-body-lg text-on-background group-hover:text-primary transition-colors">Aurelia Mint 1oz Bar</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase mt-1">99.99% Pure Gold</p>
+</div>
+<span class="font-body-md text-body-md text-on-background font-medium">Market Price</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface w-full mt-auto">
+<div class="grid grid-cols-2 md:grid-cols-5 gap-gutter py-section-gap px-margin-desktop max-w-container-max mx-auto">
+<div class="col-span-2 md:col-span-2 flex flex-col gap-6">
+<div class="font-headline-md text-headline-md text-primary">AURELIA GOLD</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">Curators of fine gold, blending heritage craftsmanship with modern elegance. A quiet luxury experience.</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-auto">© 2024 Aurelia Gold International. All Rights Reserved.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-section-title text-section-title uppercase text-on-background tracking-[0.15em] mb-2">Shop</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container transition-all duration-300 ease-in-out" href="#">Jewelry</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container transition-all duration-300 ease-in-out" href="#">Gold Bars</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container transition-all duration-300 ease-in-out" href="#">Gold Coins</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container transition-all duration-300 ease-in-out" href="#">Custom Design</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-section-title text-section-title uppercase text-on-background tracking-[0.15em] mb-2">Services</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container transition-all duration-300 ease-in-out" href="#">Appointments</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container transition-all duration-300 ease-in-out" href="#">Appraisals</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container transition-all duration-300 ease-in-out" href="#">Vault Storage</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-section-title text-section-title uppercase text-on-background tracking-[0.15em] mb-2">Customer Care</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container transition-all duration-300 ease-in-out" href="#">Contact Us</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container transition-all duration-300 ease-in-out" href="#">Shipping &amp; Returns</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container transition-all duration-300 ease-in-out" href="#">FAQ</a>
+</div>
+</div>
+</footer>
+</body></html>

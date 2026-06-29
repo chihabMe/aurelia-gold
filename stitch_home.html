@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface": "#f9f6f5",
+              "surface-dim": "#d6d4d3",
+              "secondary-fixed-dim": "#d6d4d3",
+              "primary-fixed": "#fecb00",
+              "inverse-on-surface": "#9e9c9c",
+              "on-surface": "#2f2e2e",
+              "secondary-fixed": "#e5e2e1",
+              "inverse-primary": "#fecb00",
+              "inverse-surface": "#0e0e0e",
+              "on-surface-variant": "#5c5b5b",
+              "on-error": "#ffefec",
+              "on-primary-fixed-variant": "#634e00",
+              "on-secondary-container": "#525151",
+              "on-tertiary-fixed-variant": "#6c6d6e",
+              "primary-fixed-dim": "#eebe00",
+              "surface-container-low": "#f3f0ef",
+              "surface-container-highest": "#dfdcdc",
+              "secondary-container": "#e5e2e1",
+              "primary": "#705900",
+              "on-primary-fixed": "#413200",
+              "outline-variant": "#afacac",
+              "surface-tint": "#705900",
+              "on-background": "#2f2e2e",
+              "surface-container": "#eae7e7",
+              "error-dim": "#b92902",
+              "outline": "#787676",
+              "on-secondary-fixed-variant": "#5c5b5b",
+              "tertiary": "#5a5c5c",
+              "tertiary-fixed-dim": "#f1f1f1",
+              "on-tertiary": "#f3f3f3",
+              "tertiary-container": "#ffffff",
+              "background": "#f9f6f5",
+              "on-secondary": "#f5f2f1",
+              "on-tertiary-container": "#616263",
+              "primary-dim": "#624d00",
+              "on-primary-container": "#584500",
+              "on-tertiary-fixed": "#4f5051",
+              "surface-variant": "#dfdcdc",
+              "error": "#b02500",
+              "secondary-dim": "#504f4f",
+              "surface-container-high": "#e5e2e1",
+              "secondary": "#5c5b5b",
+              "on-error-container": "#520c00",
+              "tertiary-fixed": "#ffffff",
+              "surface-bright": "#f9f6f5",
+              "primary-container": "#fecb00",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#f95630",
+              "on-secondary-fixed": "#403f3f",
+              "on-primary": "#fff1d5",
+              "tertiary-dim": "#4e5050"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .egg-gradient {
+            background: linear-gradient(135deg, #705900 0%, #fecb00 100%);
+        }
+        .yolk-glow {
+            box-shadow: 0px 24px 48px rgba(254, 203, 0, 0.15);
+        }
+        .organic-shape {
+            border-radius: 60% 40% 50% 50% / 60% 60% 40% 40%;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#f9f6f5]/80 dark:bg-[#2f2e2e]/80 backdrop-blur-xl shadow-[0px_24px_48px_rgba(47,46,46,0.06)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="text-2xl font-black text-[#2f2e2e] dark:text-[#ffffff] tracking-tighter font-headline">bayed.dev</div>
+<div class="hidden md:flex items-center space-x-12 font-headline font-semibold tracking-tight">
+<a class="text-[#705900] dark:text-[#fecb00] border-b-2 border-[#fecb00] pb-1 transition-all duration-300" href="#">Services</a>
+<a class="text-[#2f2e2e] dark:text-[#eae7e7] opacity-70 hover:opacity-100 hover:text-[#705900] transition-all duration-300" href="#">Portfolio</a>
+<a class="text-[#2f2e2e] dark:text-[#eae7e7] opacity-70 hover:opacity-100 hover:text-[#705900] transition-all duration-300" href="#">Process</a>
+<a class="text-[#2f2e2e] dark:text-[#eae7e7] opacity-70 hover:opacity-100 hover:text-[#705900] transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-8 py-3 rounded-full font-headline font-bold scale-105 active:scale-95 transition-transform">
+                Get Started
+            </button>
+</div>
+</nav>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-8 mb-40 relative">
+<div class="flex flex-col md:flex-row items-center gap-16">
+<div class="flex-1 text-left">
+<span class="inline-block px-4 py-1 mb-6 bg-surface-container rounded-full text-xs font-bold tracking-widest text-primary uppercase">Incubating Innovation</span>
+<h1 class="font-headline font-extrabold text-7xl md:text-8xl tracking-tighter leading-[0.9] mb-8 text-on-surface">
+                        Hatching <br/><span class="text-primary italic">Tomorrow's</span> <br/>Tech Today
+                    </h1>
+<p class="text-on-surface-variant text-xl max-w-lg mb-12 leading-relaxed">
+                        We curate digital excellence through meticulous software craftsmanship. From concept to code, we incubate your most ambitious ideas.
+                    </p>
+<div class="flex items-center gap-6">
+<button class="egg-gradient text-on-primary px-10 py-5 rounded-full font-headline font-extrabold text-lg shadow-xl hover:scale-105 transition-transform">
+                            Explore Our Work
+                        </button>
+<button class="text-on-surface font-headline font-bold flex items-center gap-2 group">
+                            Our Process 
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex-1 relative flex justify-center">
+<!-- Stylized Egg Illustration -->
+<div class="relative w-[320px] h-[420px] md:w-[450px] md:h-[600px] organic-shape bg-surface-container-lowest shadow-2xl flex items-center justify-center overflow-hidden border border-white/50">
+<div class="absolute inset-0 egg-gradient opacity-10 blur-3xl"></div>
+<!-- Inner "Yolk" Pulse -->
+<div class="w-48 h-48 md:w-64 md:h-64 rounded-full egg-gradient yolk-glow flex items-center justify-center relative">
+<span class="material-symbols-outlined text-on-primary text-7xl md:text-9xl" data-icon="lightbulb" data-weight="fill" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+<div class="absolute inset-0 rounded-full border-4 border-white/20 scale-125"></div>
+</div>
+</div>
+<!-- Floating Tech Pills -->
+<div class="absolute -top-10 -right-4 bg-surface-container-lowest p-6 rounded-xl shadow-lg flex items-center gap-4 animate-bounce">
+<span class="material-symbols-outlined text-primary" data-icon="rocket_launch">rocket_launch</span>
+<div class="text-sm font-bold">Fast Deployment</div>
+</div>
+<div class="absolute bottom-10 -left-10 bg-surface-container-lowest p-6 rounded-xl shadow-lg flex items-center gap-4">
+<span class="material-symbols-outlined text-primary-container" data-icon="verified" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+<div class="text-sm font-bold">Premium Quality</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Expertise Bento Grid -->
+<section class="bg-surface-container-low py-32">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-20 max-w-2xl">
+<h2 class="font-headline font-extrabold text-5xl tracking-tight mb-6">Our Expertise</h2>
+<p class="text-on-surface-variant text-lg">We don't just build software; we architect experiences across every digital touchpoint.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Mobile Apps -->
+<div class="md:col-span-8 bg-surface-container-lowest p-12 rounded-xl flex flex-col md:flex-row gap-12 items-center hover:scale-[1.01] transition-all group">
+<div class="flex-1">
+<div class="w-16 h-16 rounded-full bg-primary-container flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-on-primary-fixed text-3xl" data-icon="smartphone">smartphone</span>
+</div>
+<h3 class="font-headline font-bold text-3xl mb-4">Mobile Apps</h3>
+<p class="text-on-surface-variant mb-8">Native and cross-platform solutions that live in your users' pockets. Engineered for performance and fluidity.</p>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-surface-container rounded-full text-xs font-bold">iOS</span>
+<span class="px-4 py-2 bg-surface-container rounded-full text-xs font-bold">Android</span>
+<span class="px-4 py-2 bg-surface-container rounded-full text-xs font-bold">Flutter</span>
+</div>
+</div>
+<div class="flex-1 w-full h-64 bg-surface-container rounded-lg overflow-hidden relative">
+<img alt="Mobile app development concept" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Smartphone showing a modern minimalist interface design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj9bcET7uEdLppWnL2Pc-U0MzEt4TVK1TbHE_79iicKhr-saXTUEMFLI2tkSSGQ1kVfM2bIij-vba7ba2A2SS09Vhuyb7byfq7HesV4G69ctIAfFr6hxNYQ41MoPMROCkanWjgI1080ilK3pjWc_s1WIDBbE8oZ7dlA-ymvvRr9i8QS_Ih5ESSQA3saoIztZCGkGBJrutUu7h-Ag7FBxsJWfzakvywvxhBmKa1VzWc-nBkNXGr2FGZL2fg-0oy7uVocmlox8FiGHIg"/>
+</div>
+</div>
+<!-- SaaS -->
+<div class="md:col-span-4 bg-primary text-on-primary p-12 rounded-xl flex flex-col justify-between hover:scale-[1.01] transition-all">
+<div>
+<span class="material-symbols-outlined text-primary-container text-5xl mb-8" data-icon="database">database</span>
+<h3 class="font-headline font-bold text-3xl mb-4 text-white">SaaS Solutions</h3>
+<p class="opacity-80">Scalable cloud architectures designed to grow with your business goals.</p>
+</div>
+<button class="mt-12 w-full py-4 bg-white text-primary rounded-full font-bold">View Scalability</button>
+</div>
+<!-- Websites -->
+<div class="md:col-span-4 bg-surface-container-highest p-12 rounded-xl flex flex-col justify-between hover:scale-[1.01] transition-all group">
+<div>
+<div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-on-surface text-3xl" data-icon="language">language</span>
+</div>
+<h3 class="font-headline font-bold text-3xl mb-4">Websites</h3>
+<p class="text-on-surface-variant">Editorial-grade digital presences that convert visitors into loyal advocates.</p>
+</div>
+<div class="mt-8 overflow-hidden rounded-lg">
+<img alt="Website design concept" class="w-full grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Clean minimal website layout on a desktop screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAw8IbuHP85G21QCEWvN-lamA3ZWDbHJq2BJEgmlzIHrDHnVGpNWdMGjB_OERPfawbwc6ffW8F-xRkBvUWZ5_Kf_ngoBB_jifX7YgedlqEMA0_qvGw6V3GTfw4kx2IfMk-1O-K8bD_pM5j7XbqnGejcBvTVAv-wNajxYAaD60obvVEJ-OLIagd9L1jNwHuiwEqDzh1CpXvA71fiQwGNYBs_AI--BelN3u2QgulfZxXUxTIvKGZRBAaLFPq0fDjSpqmmVpK7PloaD6G"/>
+</div>
+</div>
+<!-- Innovation -->
+<div class="md:col-span-8 bg-surface-container-lowest p-12 rounded-xl flex flex-col justify-center border-2 border-primary-container/20">
+<div class="flex items-start gap-8">
+<div class="hidden sm:block">
+<div class="w-24 h-32 organic-shape bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline font-bold text-3xl mb-4">Custom Incubation</h3>
+<p class="text-on-surface-variant text-lg mb-8 leading-relaxed">Have a unique problem? Our laboratory is equipped to engineer bespoke software solutions that don't fit into standard categories. We specialize in the "impossible".</p>
+<a class="text-primary font-bold flex items-center gap-2" href="#">
+                                    Start a conversation
+                                    <span class="material-symbols-outlined" data-icon="north_east">north_east</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-40 max-w-7xl mx-auto px-8">
+<div class="bg-surface-container-lowest rounded-xl p-16 md:p-24 text-center relative overflow-hidden shadow-2xl">
+<div class="absolute top-0 right-0 w-64 h-64 egg-gradient opacity-10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+<div class="relative z-10">
+<h2 class="font-headline font-extrabold text-5xl md:text-7xl mb-8 tracking-tighter">Ready to hatch your next <br/><span class="text-primary">big idea?</span></h2>
+<p class="text-xl text-on-surface-variant max-w-2xl mx-auto mb-12">Join the ranks of innovators who chose bayed.dev to bring their digital vision to life.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="egg-gradient text-on-primary px-12 py-5 rounded-full font-headline font-extrabold text-xl shadow-lg hover:scale-105 transition-transform">Get Started Now</button>
+<button class="bg-surface-container text-on-surface px-12 py-5 rounded-full font-headline font-extrabold text-xl hover:bg-surface-container-high transition-colors">Book a Call</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-16 pb-8 bg-[#f3f0ef] dark:bg-[#1a1a1a]">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="font-['Manrope'] font-bold text-[#2f2e2e] dark:text-white text-xl">bayed.dev</div>
+<div class="flex gap-8 font-['Inter'] text-sm text-[#2f2e2e] dark:text-[#dfdcdc]">
+<a class="opacity-60 hover:opacity-100 hover:text-[#705900] transition-opacity duration-200" href="#">Privacy Policy</a>
+<a class="opacity-60 hover:opacity-100 hover:text-[#705900] transition-opacity duration-200" href="#">Terms of Service</a>
+<a class="opacity-60 hover:opacity-100 hover:text-[#705900] transition-opacity duration-200" href="#">LinkedIn</a>
+<a class="opacity-60 hover:opacity-100 hover:text-[#705900] transition-opacity duration-200" href="#">GitHub</a>
+</div>
+<div class="font-['Inter'] text-sm text-[#2f2e2e] dark:text-[#dfdcdc] opacity-60">
+                © 2024 bayed.dev - Incubating Digital Excellence
+            </div>
+</div>
+</footer>
+</body></html>

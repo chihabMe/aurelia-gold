@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AURELIA GOLD | Product Details</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary": "#45655a",
+                      "secondary-fixed-dim": "#abcec1",
+                      "on-primary-fixed-variant": "#5d4200",
+                      "on-background": "#1d1b18",
+                      "on-surface": "#1d1b18",
+                      "background": "#fff8f3",
+                      "on-tertiary-fixed-variant": "#484740",
+                      "surface-bright": "#fff8f3",
+                      "primary-container": "#b6924a",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed": "#e6e2d9",
+                      "inverse-primary": "#e9c174",
+                      "on-primary-container": "#402c00",
+                      "error-container": "#ffdad6",
+                      "inverse-surface": "#33302d",
+                      "surface-container-highest": "#e8e1dc",
+                      "outline-variant": "#d1c5b3",
+                      "on-secondary-fixed": "#002019",
+                      "primary-fixed": "#ffdea4",
+                      "surface-container-low": "#f9f2ed",
+                      "on-tertiary-fixed": "#1c1c16",
+                      "surface": "#fff8f3",
+                      "surface-dim": "#dfd9d4",
+                      "on-primary-fixed": "#261900",
+                      "on-secondary-container": "#49695e",
+                      "on-tertiary-container": "#31302a",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#ede7e2",
+                      "tertiary": "#605e58",
+                      "tertiary-container": "#9a978f",
+                      "primary": "#785a16",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-tint": "#785a16",
+                      "outline": "#7f7667",
+                      "primary-fixed-dim": "#e9c174",
+                      "tertiary-fixed-dim": "#c9c6be",
+                      "on-secondary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "secondary-fixed": "#c7eadd",
+                      "surface-variant": "#e8e1dc",
+                      "on-secondary-fixed-variant": "#2d4d43",
+                      "secondary-container": "#c4e7da",
+                      "inverse-on-surface": "#f6f0ea",
+                      "on-error": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "on-surface-variant": "#4e4638",
+                      "surface-container": "#f3ede7"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "unit": "8px",
+                      "container-max": "1280px",
+                      "section-gap": "120px",
+                      "margin-desktop": "64px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "display-lg-mobile": [
+                              "EB Garamond"
+                      ],
+                      "body-md": [
+                              "Manrope"
+                      ],
+                      "headline-md": [
+                              "EB Garamond"
+                      ],
+                      "label-sm": [
+                              "Manrope"
+                      ],
+                      "display-lg": [
+                              "EB Garamond"
+                      ],
+                      "section-title": [
+                              "Manrope"
+                      ],
+                      "body-lg": [
+                              "Manrope"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "72px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "section-title": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.15em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        /* Custom Utilities for precise requirements */
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Whisper Shadow for Product Cards */
+        .shadow-whisper {
+            box-shadow: 0px 4px 20px rgba(25, 23, 20, 0.04);
+        }
+
+        /* Hide scrollbar for clean horizontal scrolls */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-surface docked full-width top-0 sticky z-50 border-b border-outline-variant shadow-none transition-opacity duration-300">
+<div class="flex flex-col w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-unit">
+<!-- Top Utility Bar (Search & Actions) -->
+<div class="flex justify-between items-center w-full py-2">
+<!-- Empty left spacer for alignment if search is on right, but we need search_bar: "on_right" logic. Let's put logo center, links bottom, utilities top right/left. -->
+<div class="flex-1"></div>
+<div class="flex-1 flex justify-center">
+<a class="font-display-lg text-display-lg tracking-tighter text-primary" href="#">AURELIA GOLD</a>
+</div>
+<div class="flex-1 flex justify-end items-center gap-6">
+<button class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-all font-body-md text-body-md uppercase tracking-widest">
+<span>Account</span>
+</button>
+<div class="flex items-center gap-4 text-primary">
+<button aria-label="search" class="hover:text-primary-container transition-all">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button aria-label="favorite" class="hover:text-primary-container transition-all">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button aria-label="shopping_bag" class="flex items-center gap-2 hover:text-primary-container transition-all">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="font-body-md text-body-md uppercase tracking-widest">Bag</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav class="flex justify-center items-center gap-8 py-4 w-full">
+<a class="font-body-md text-body-md uppercase tracking-widest text-primary border-b-2 border-primary pb-1 opacity-80 transition-opacity" href="#">Shop</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Jewelry</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Gold Bars</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Gold Coins</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Wedding</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Custom Design</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Our Story</a>
+</nav>
+</div>
+</header>
+<main>
+<!-- Product Details Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-section-gap">
+<!-- Breadcrumbs -->
+<nav aria-label="Breadcrumb" class="flex text-on-surface-variant font-label-sm text-label-sm uppercase tracking-widest mb-8">
+<ol class="inline-flex items-center space-x-2">
+<li class="inline-flex items-center">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+</li>
+<li>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-[16px] mx-1">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Shop</a>
+</div>
+</li>
+<li>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-[16px] mx-1">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Jewelry</a>
+</div>
+</li>
+<li aria-current="page">
+<div class="flex items-center">
+<span class="material-symbols-outlined text-[16px] mx-1">chevron_right</span>
+<span class="text-on-surface">The Sovereign Cuff</span>
+</div>
+</li>
+</ol>
+</nav>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter relative">
+<!-- Left Column: Gallery (7 Columns) -->
+<div class="col-span-1 md:col-span-7 flex flex-col gap-unit">
+<!-- Main Macro Image -->
+<div class="w-full aspect-[4/5] md:aspect-auto md:h-[800px] bg-surface-container-lowest overflow-hidden flex items-center justify-center cursor-crosshair">
+<img alt="The Sovereign Cuff Macro" class="w-full h-full object-cover object-center transition-transform duration-700 hover:scale-105" data-alt="Extreme macro photography of a thick, 22K solid gold cuff bracelet resting on a pristine, warm ivory museum pedestal. The lighting is high-key and soft, highlighting the meticulous hammered texture and brilliant luster of the gold against the minimalist background. Deep blacks and warm white tones create a museum-curatorial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuARGL_DWGF2Zy8IiKG-ONiDmiGrNojE49dQ3BFaAg5ptCH4gc47OZkfby-WDsBIEuQ3W6EzjJBoaObca3FpNUdHxk56gUNxWMIn_xyJT5H7qFoMeyXCJATsy3AyhRjeGZAyr-ex3FtcqnN2slSi2j5q7va0SfhbStdSK7FNxunB68-azlg3hMaa8wQGqVoPT_FjJGfYDa6Sa0EMy_7yx4pWhTc2dY67u1YzjoiVU2MJ5KlwXB2pA95mYyR7-iimt7-PzktPpGl7YHTl"/>
+</div>
+<!-- Secondary Grid (Lifestyle & 360) -->
+<div class="grid grid-cols-2 gap-unit">
+<div class="aspect-square bg-surface-container-lowest overflow-hidden">
+<img alt="Lifestyle shot" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" data-alt="A sophisticated editorial lifestyle shot of a woman's wrist wearing the heavy 22K gold cuff bracelet. She is dressed in an understated tailored cream silk blouse. The setting is a bright, sunlit minimalist room with soft, diffused shadows, conveying a sense of quiet luxury and high-net-worth elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCclp4W36tN_Sg0TWlL3KvszWIMEn4jSVHMDY4qXwx3F7Y-gqBu3q3VUtF_eiojaQJJhx2KOr2OUo5Z4a2uELp3IQumowjdJUk_UpSV_QatIBwmsw4Yt6-w8tH2qexn81ERYAqJGQYwH6-pXHE8-VWrY2o-9gAd7P_dlCqyKlPgLK5ukBRurEOC_fZzLMfZOMWmXH_c0VYIG9OsWAGT37iZy6Wm5NIyxd7Ml31gQJWcQWqlYQY58yze9epXoaPu4Djf3T1V1u5jWn_R"/>
+</div>
+<div class="aspect-square bg-surface-container-lowest overflow-hidden relative group">
+<img alt="360 view" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" data-alt="A clean, isolated product photograph of the 22K gold cuff bracelet shown from an angled perspective, hinting at a 360-degree view. The background is pure white to warm ivory, emphasizing the item's precise geometry, weight, and premium craftsmanship without any distractions." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfDEOmaf7OceFSTwWmnizaOvsb0QYNuoeR6cOhphur8xCrrpYBOjbySfyQakLxbwOIbfQRCjeGZPpAUmZ_ifIkpkxlQ4rLoMXTwVKDmetjDo9ZTpljTqDaxYmNVyTwp94FbbeYoc4LQwBlCUgUJYpqp-_52A8L62iT0x2DGtpJkQ_SA4zAXHGkjkVu4CCBGjDD-ofn7f2GVt6fcc4ZG0UWaFkjBReViMsrLL-jVbbUPDCOQ-njK81YTW1n2HGMUqFAlXrFFu7-ebSx"/>
+<div class="absolute inset-0 bg-black/5 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-white text-4xl drop-shadow-md">360</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Product Info Sticky (5 Columns) -->
+<div class="col-span-1 md:col-span-5 relative">
+<div class="sticky top-[120px] flex flex-col pt-8 md:pt-0">
+<!-- Meta Info -->
+<div class="flex justify-between items-start mb-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">REF. 892-AURELIA-G</span>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined icon-fill text-[16px]">star</span>
+<span class="material-symbols-outlined icon-fill text-[16px]">star</span>
+<span class="material-symbols-outlined icon-fill text-[16px]">star</span>
+<span class="material-symbols-outlined icon-fill text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star_half</span>
+<a class="ml-2 font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors underline decoration-outline-variant underline-offset-4" href="#reviews">(24)</a>
+</div>
+</div>
+<!-- Title & Core Specs -->
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6 leading-tight">The Sovereign Cuff</h1>
+<div class="flex items-center gap-6 mb-8 text-on-surface-variant font-body-md text-body-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">diamond</span>
+<span>22K Pure Gold</span>
+</div>
+<div class="h-4 w-px bg-outline-variant"></div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">scale</span>
+<span>12.5g Weight</span>
+</div>
+</div>
+<!-- Price -->
+<div class="mb-8">
+<span class="font-headline-md text-headline-md text-on-surface block mb-2">$3,450.00</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Prices include applicable taxes. Shipping calculated at checkout.</p>
+</div>
+<!-- Price Breakdown Accordion -->
+<div class="border border-outline-variant rounded-DEFAULT mb-8 bg-surface-container-lowest">
+<button class="accordion-btn w-full flex justify-between items-center p-4 text-left focus:outline-none focus:ring-1 focus:ring-primary rounded-DEFAULT">
+<span class="font-section-title text-section-title text-on-surface uppercase tracking-widest">Value Breakdown</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300">expand_more</span>
+</button>
+<div class="accordion-content hidden px-4 pb-4 font-body-md text-body-md text-on-surface-variant">
+<div class="space-y-3 pt-2 border-t border-outline-variant">
+<div class="flex justify-between">
+<span>Current Gold Value (12.5g)</span>
+<span>$985.00</span>
+</div>
+<div class="flex justify-between">
+<span>Artisanal Craftsmanship</span>
+<span>$2,100.00</span>
+</div>
+<div class="flex justify-between">
+<span>Taxes &amp; Duties</span>
+<span>$365.00</span>
+</div>
+<div class="flex justify-between font-bold text-on-surface pt-2 border-t border-outline-variant/50">
+<span>Final Total</span>
+<span>$3,450.00</span>
+</div>
+<p class="font-label-sm text-label-sm mt-4 text-on-surface-variant italic">Gold value is transparently linked to real-time market rates at the time of crafting.</p>
+</div>
+</div>
+</div>
+<!-- Selectors -->
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant mb-2" for="size">Size</label>
+<div class="relative">
+<select class="appearance-none w-full bg-transparent border-b border-outline-variant py-3 pr-8 focus:outline-none focus:border-primary font-body-md text-body-md text-on-surface rounded-none cursor-pointer" id="size">
+<option>Small (15cm)</option>
+<option selected="">Medium (17cm)</option>
+<option>Large (19cm)</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">arrow_drop_down</span>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant mb-2" for="qty">Quantity</label>
+<div class="relative">
+<select class="appearance-none w-full bg-transparent border-b border-outline-variant py-3 pr-8 focus:outline-none focus:border-primary font-body-md text-body-md text-on-surface rounded-none cursor-pointer" id="qty">
+<option>1</option>
+<option>2</option>
+<option>3</option>
+</select>
+<span class="material-symbols-outlined absolute right-0 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">arrow_drop_down</span>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-4 mb-12">
+<button class="w-full bg-secondary hover:bg-on-secondary-fixed-variant text-on-secondary py-4 px-6 font-section-title text-section-title uppercase tracking-[0.2em] transition-colors duration-300 flex justify-center items-center gap-2 rounded">
+<span>Add to Bag</span>
+<span class="material-symbols-outlined text-[20px]">lock</span>
+</button>
+<button class="w-full border border-outline-variant hover:border-primary text-on-surface bg-transparent py-4 px-6 font-section-title text-section-title uppercase tracking-[0.2em] transition-all duration-300 rounded">
+                                Book a Consultation
+                            </button>
+</div>
+<!-- Detail Accordions -->
+<div class="border-t border-outline-variant">
+<!-- Details -->
+<div class="border-b border-outline-variant">
+<button class="accordion-btn w-full flex justify-between items-center py-6 text-left focus:outline-none group">
+<span class="font-section-title text-section-title text-on-surface group-hover:text-primary transition-colors">Details</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300">add</span>
+</button>
+<div class="accordion-content hidden pb-6 font-body-md text-body-md text-on-surface-variant">
+<p>A masterclass in understated elegance, The Sovereign Cuff is forged from a solid core of 22-karat gold. Its surface is painstakingly hand-hammered by our master goldsmiths in Geneva, creating a distinct, tactile finish that catches the light with a quiet brilliance. Designed to mold to the wearer over time, it is an heirloom piece intended for daily reverence.</p>
+</div>
+</div>
+<!-- Hallmark & Certification -->
+<div class="border-b border-outline-variant">
+<button class="accordion-btn w-full flex justify-between items-center py-6 text-left focus:outline-none group">
+<span class="font-section-title text-section-title text-on-surface group-hover:text-primary transition-colors">Hallmark &amp; Certification</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300">add</span>
+</button>
+<div class="accordion-content hidden pb-6 font-body-md text-body-md text-on-surface-variant">
+<p>Every Aurelia Gold piece is rigorously tested and stamped with the Swiss precious metals hallmark, guaranteeing its 22K purity. This piece is accompanied by a uniquely serialized Certificate of Authenticity, sealed within our signature curatorial portfolio.</p>
+</div>
+</div>
+<!-- Delivery & Insurance -->
+<div class="border-b border-outline-variant">
+<button class="accordion-btn w-full flex justify-between items-center py-6 text-left focus:outline-none group">
+<span class="font-section-title text-section-title text-on-surface group-hover:text-primary transition-colors">Delivery &amp; Insurance</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300">add</span>
+</button>
+<div class="accordion-content hidden pb-6 font-body-md text-body-md text-on-surface-variant">
+<p>Complimentary secured global shipping via armored transport. Your piece is fully insured by Aurelia Gold from our vault until it is signed for at your designated secure address.</p>
+</div>
+</div>
+<!-- Care -->
+<div class="border-b border-outline-variant">
+<button class="accordion-btn w-full flex justify-between items-center py-6 text-left focus:outline-none group">
+<span class="font-section-title text-section-title text-on-surface group-hover:text-primary transition-colors">Care</span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300">add</span>
+</button>
+<div class="accordion-content hidden pb-6 font-body-md text-body-md text-on-surface-variant">
+<p>While 22K gold is highly durable, its high purity makes it susceptible to minor scratching—a natural patina that adds character. Clean gently with the provided chamois cloth and warm, purified water. Avoid harsh chemicals.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Craftsmanship Story (Asymmetric Split) -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="col-span-1 md:col-span-5 order-2 md:order-1 flex flex-col justify-center pr-0 md:pr-12">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em] mb-4 block">The Heritage</span>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-6">Forged by Time. Perfected by Hand.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                        Our ateliers reject mass production. The creation of The Sovereign Cuff requires over forty hours of focused, manual craftsmanship. Each strike of the hammer is calculated, leaving a unique topographic map upon the gold's surface. It is not merely jewelry; it is a wearable sculpture, preserving the ancient arts of metallurgy for the modern connoisseur.
+                    </p>
+<a class="inline-flex items-center gap-2 text-on-surface font-section-title text-section-title uppercase tracking-widest hover:text-primary transition-colors w-max pb-1 border-b border-on-surface hover:border-primary" href="#">
+                        Discover Our Ateliers
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<div class="col-span-1 md:col-span-7 order-1 md:order-2 mb-12 md:mb-0">
+<div class="aspect-[4/3] w-full bg-surface-container-lowest overflow-hidden">
+<img alt="Craftsmanship" class="w-full h-full object-cover" data-alt="A cinematic, moody photograph of a master craftsman's hands working on a glowing piece of gold jewelry at a wooden workbench. Subtle sparks and a soft, warm directional light contrast with deep, rich shadows in the background. The atmosphere evokes a sense of timeless heritage, meticulous skill, and high-end artisanal luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ2p5TI0-mwvIPSXiz-PP6lLfvEhXg69gwi6wbRO7p7UrLVMLbRpyrNP5A91ruR2qyuX1gEkXG6v-qDun3yagBEnectiIbEdpeKf4E4nBUnOAzbSsikDoCJ9rQcyLrkS1--xtqFgAXghpIzuXqx3txDz_vWCp7Jb6YQCI8F_30d6bDgGwbZvajtM0k6zAP68X4gOUmoJ6whiy28yviw9WLiqvTD51-nshGSwv8vI85rgqOmyxNyUcnQ1-bPcgDAUaYe_8m5t_7nm0o"/>
+</div>
+</div>
+</div>
+</section>
+<!-- You May Also Like (Bento Grid Style) -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-12 text-center">Curated Additions</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Product Card 1 -->
+<a class="group block bg-surface-container-lowest shadow-whisper border border-outline-variant border-opacity-50 transition-transform duration-300 hover:-translate-y-1" href="#">
+<div class="aspect-[4/5] overflow-hidden bg-surface-bright p-8 flex items-center justify-center">
+<img alt="The Geometric Pendant" class="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105" data-alt="A delicate, minimalist 22K gold chain necklace featuring a single, perfect geometric gold pendant. Photographed on a warm ivory background with soft, diffused lighting to emphasize its understated elegance and quiet luxury appeal. The style is modern, refined, and gallery-like." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7wCHDbtmnHw0A5-dmLLxg2auZ8rfEsfgcQ9qF_wO65H37IEWPGjb_kC826-f0_f4CzqOpGJ_NJnZ2wOGSa5RtI5s8IS1FbwF9r3sGbMhMWGhIIh9D7QLokyX6E1QU-Ziv7BdmplYlyTvK3c2TtlKz78vRL-_BLylNoXX_Y6WjR_Y8t9xBYBnd2LSVz4GhzgrHIPrmIQQ2faX7XnxAaCeFWOfrzUklq0T9U40RfMZuycdqPs-wU2I8Iem26l7MCAn9LgFSNRXGu3FP"/>
+</div>
+<div class="p-6 text-center border-t border-outline-variant border-opacity-30">
+<h4 class="font-headline-md text-[24px] leading-8 text-on-surface mb-2 group-hover:text-primary transition-colors">The Solstice Pendant</h4>
+<p class="font-body-md text-body-md text-on-surface-variant font-bold">$1,250.00</p>
+</div>
+</a>
+<!-- Product Card 2 -->
+<a class="group block bg-surface-container-lowest shadow-whisper border border-outline-variant border-opacity-50 transition-transform duration-300 hover:-translate-y-1" href="#">
+<div class="aspect-[4/5] overflow-hidden bg-surface-bright p-8 flex items-center justify-center">
+<img alt="The Heirloom Signet" class="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105" data-alt="A thick, classic 22K gold signet ring with a completely smooth, polished face, resting on a stark white architectural plinth. The lighting is crisp, highlighting the flawless reflective surface of the gold. The image conveys power, permanence, and sophisticated curation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbw6ApwUNhgcD9BZXIUFa-7RGGcnzXfZz8s3fI0m02rzg_Zy4uzSGeUXB0XeAlI6jV_9uUbFxS-Roon9O9JrhZ5Z-hjSIiXMHVCJbmuSYOtMYYAZPx2l8RQjx9AYt9uO8Y_LNtFfPKirlaO30ikg6uHqHQKUp4w2euU99UVD29Qi5TceCdlUUMyGfZCNmdOzGhIJKmqs6s-uCElzhS1ExhGn0tz5Co_0-PeWIqfUHe_VUv2RymJR6VF72bpJI_oZ-2Vjh3XF10TOXI"/>
+</div>
+<div class="p-6 text-center border-t border-outline-variant border-opacity-30">
+<h4 class="font-headline-md text-[24px] leading-8 text-on-surface mb-2 group-hover:text-primary transition-colors">The Heirloom Signet</h4>
+<p class="font-body-md text-body-md text-on-surface-variant font-bold">$2,800.00</p>
+</div>
+</a>
+<!-- Product Card 3 -->
+<a class="group block bg-surface-container-lowest shadow-whisper border border-outline-variant border-opacity-50 transition-transform duration-300 hover:-translate-y-1" href="#">
+<div class="aspect-[4/5] overflow-hidden bg-surface-bright p-8 flex items-center justify-center">
+<img alt="The Aurelia Drops" class="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105" data-alt="A pair of elegant, elongated 22K gold drop earrings featuring a subtle hammered texture. Displayed against a warm cream backdrop, the lighting softly catches the textured surfaces, emphasizing the artisanal craft and high-net-worth aesthetic. A quiet, museum-quality presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTiuo4NUbI7dC5yOAjNxi1ES0ra_v-_-c5Av5Rd-6SXETzaHq3Smywi6If-tyZrz6kzAD743UzQLm2VYSVPSzMZjj6l89Em6Z_RQK9-A6Ghs8B_RWM78GdOKXE3ud_UsZQ92QKYhUHwD4jPtk-XcGq2tVDa3jC0HYmOmtX6Di9UEQEZveZ62HFV6llWxmRlGEM_S9c_IjkfXYmbsZG8kLhxBy2R3HoohKRrv099tzsrEe_Xuy7Bk63waa92_4ue0id0IUCIj6bmd2i"/>
+</div>
+<div class="p-6 text-center border-t border-outline-variant border-opacity-30">
+<h4 class="font-headline-md text-[24px] leading-8 text-on-surface mb-2 group-hover:text-primary transition-colors">The Aurelia Drops</h4>
+<p class="font-body-md text-body-md text-on-surface-variant font-bold">$1,950.00</p>
+</div>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface full-width">
+<div class="grid grid-cols-2 md:grid-cols-5 gap-gutter py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto Transition-all duration-300 ease-in-out">
+<!-- Brand Column -->
+<div class="col-span-2 md:col-span-2 flex flex-col justify-between mb-8 md:mb-0">
+<div>
+<a class="font-headline-md text-headline-md text-primary block mb-6" href="#">AURELIA GOLD</a>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">Curators of timeless 22K investments and artisanal heirloom jewelry.</p>
+</div>
+<div class="mt-12">
+<p class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim">© 2024 Aurelia Gold International. All Rights Reserved.</p>
+</div>
+</div>
+<!-- Links Columns -->
+<div class="col-span-1">
+<h4 class="font-section-title text-section-title text-on-surface uppercase tracking-widest mb-6">Explore</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-primary font-bold hover:underline decoration-primary-container" href="#">Shop</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container" href="#">Services</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-section-title text-section-title text-on-surface uppercase tracking-widest mb-6">Support</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container" href="#">Customer Care</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container" href="#">Company</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-section-title text-section-title text-on-surface uppercase tracking-widest mb-6">Information</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-primary hover:underline decoration-primary-container" href="#">Legal</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<!-- Interactive Scripts -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Accordion Logic
+            const accordions = document.querySelectorAll('.accordion-btn');
+            
+            accordions.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('.material-symbols-outlined');
+                    
+                    // Toggle current
+                    content.classList.toggle('hidden');
+                    
+                    // Icon animation logic based on text content (add/remove vs expand_more/less)
+                    if (icon.textContent === 'add') {
+                        icon.textContent = 'remove';
+                        icon.classList.add('rotate-180');
+                    } else if (icon.textContent === 'remove') {
+                        icon.textContent = 'add';
+                        icon.classList.remove('rotate-180');
+                    } else if (icon.textContent === 'expand_more') {
+                        icon.textContent = 'expand_less';
+                    } else if (icon.textContent === 'expand_less') {
+                        icon.textContent = 'expand_more';
+                    }
+                });
+            });
+        });
+    </script>
+</body></html>

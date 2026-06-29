@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Investment Gold | Aurelia Gold International</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary": "#45655a",
+                      "secondary-fixed-dim": "#abcec1",
+                      "on-primary-fixed-variant": "#5d4200",
+                      "on-background": "#1d1b18",
+                      "on-surface": "#1d1b18",
+                      "background": "#fff8f3",
+                      "on-tertiary-fixed-variant": "#484740",
+                      "surface-bright": "#fff8f3",
+                      "primary-container": "#b6924a",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed": "#e6e2d9",
+                      "inverse-primary": "#e9c174",
+                      "on-primary-container": "#402c00",
+                      "error-container": "#ffdad6",
+                      "inverse-surface": "#33302d",
+                      "surface-container-highest": "#e8e1dc",
+                      "outline-variant": "#d1c5b3",
+                      "on-secondary-fixed": "#002019",
+                      "primary-fixed": "#ffdea4",
+                      "surface-container-low": "#f9f2ed",
+                      "on-tertiary-fixed": "#1c1c16",
+                      "surface": "#fff8f3",
+                      "surface-dim": "#dfd9d4",
+                      "on-primary-fixed": "#261900",
+                      "on-secondary-container": "#49695e",
+                      "on-tertiary-container": "#31302a",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#ede7e2",
+                      "tertiary": "#605e58",
+                      "tertiary-container": "#9a978f",
+                      "primary": "#785a16",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-tint": "#785a16",
+                      "outline": "#7f7667",
+                      "primary-fixed-dim": "#e9c174",
+                      "tertiary-fixed-dim": "#c9c6be",
+                      "on-secondary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "secondary-fixed": "#c7eadd",
+                      "surface-variant": "#e8e1dc",
+                      "on-secondary-fixed-variant": "#2d4d43",
+                      "secondary-container": "#c4e7da",
+                      "inverse-on-surface": "#f6f0ea",
+                      "on-error": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "on-surface-variant": "#4e4638",
+                      "surface-container": "#f3ede7"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "unit": "8px",
+                      "container-max": "1280px",
+                      "section-gap": "120px",
+                      "margin-desktop": "64px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "display-lg-mobile": [
+                              "EB Garamond"
+                      ],
+                      "body-md": [
+                              "Manrope"
+                      ],
+                      "headline-md": [
+                              "EB Garamond"
+                      ],
+                      "label-sm": [
+                              "Manrope"
+                      ],
+                      "display-lg": [
+                              "EB Garamond"
+                      ],
+                      "section-title": [
+                              "Manrope"
+                      ],
+                      "body-lg": [
+                              "Manrope"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "72px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "section-title": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.15em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        .whisper-shadow {
+            box-shadow: 0px 4px 20px rgba(25, 23, 20, 0.04);
+        }
+
+        .border-subtle {
+            border-color: theme('colors.outline-variant');
+        }
+
+        /* Subtle chart animation */
+        @keyframes strokeDash {
+            to { stroke-dashoffset: 0; }
+        }
+        .animate-chart-line {
+            stroke-dasharray: 1000;
+            stroke-dashoffset: 1000;
+            animation: strokeDash 2s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="bg-surface docked full-width top-0 sticky z-50 border-b border-outline-variant transition-opacity duration-300">
+<div class="flex flex-col w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex items-center justify-between h-[80px]">
+<!-- Brand -->
+<div class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg tracking-tighter text-primary">
+<a class="hover:opacity-80 transition-opacity" href="#">AURELIA GOLD</a>
+</div>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Shop</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Jewelry</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-primary border-b-2 border-primary pb-1" href="#">Gold Bars</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-primary border-b-2 border-primary pb-1" href="#">Gold Coins</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Wedding</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Custom Design</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Our Story</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center space-x-6">
+<button aria-label="Search" class="text-on-surface-variant hover:text-primary-container transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+</button>
+<button aria-label="Favorite" class="text-on-surface-variant hover:text-primary-container transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+<button aria-label="Account" class="text-on-surface-variant hover:text-primary-container transition-all flex items-center gap-2">
+<span class="hidden md:block font-label-sm text-label-sm uppercase tracking-widest">Account</span>
+</button>
+<button aria-label="Bag" class="text-on-surface-variant hover:text-primary-container transition-all flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+<span class="hidden md:block font-label-sm text-label-sm uppercase tracking-widest">Bag</span>
+</button>
+<!-- Mobile Menu Toggle -->
+<button aria-label="Menu" class="md:hidden text-on-surface-variant hover:text-primary-container transition-all">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Market Overview Section -->
+<section class="py-margin-mobile md:py-margin-desktop px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto border-b border-subtle">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-end">
+<!-- Live Price Indicator -->
+<div class="lg:col-span-5 flex flex-col justify-end space-y-4">
+<span class="font-section-title text-section-title text-primary uppercase">Live Market Reference</span>
+<div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background m-0">$2,345.60 <span class="font-body-lg text-body-lg text-on-surface-variant align-top">/oz</span></h1>
+<div class="flex items-center gap-2 mt-2">
+<span class="material-symbols-outlined text-secondary text-sm">arrow_upward</span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">+12.40 (0.53%) Today</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md mt-4">
+                        Prices updated in real-time. Aurelia Gold guarantees a maximum 2.5% premium over spot on all standard bars, ensuring transparent financial mechanics for our investors.
+                    </p>
+</div>
+<!-- 7-Day Chart Abstract -->
+<div class="lg:col-span-7 h-[200px] md:h-[300px] relative w-full flex items-end border-l border-b border-subtle pl-4 pb-4">
+<!-- Simple SVG line chart representation -->
+<svg class="w-full h-full absolute bottom-0 left-0 pt-8 pr-4" preserveaspectratio="none" viewbox="0 0 100 50">
+<path class="animate-chart-line" d="M0,45 L10,42 L20,38 L30,40 L40,25 L50,28 L60,15 L70,18 L80,5 L90,10 L100,2" fill="none" stroke="theme('colors.primary')" stroke-width="0.5"></path>
+<!-- Subtle gradient under line -->
+<path d="M0,45 L10,42 L20,38 L30,40 L40,25 L50,28 L60,15 L70,18 L80,5 L90,10 L100,2 L100,50 L0,50 Z" fill="url(#chartGradient)" opacity="0.2"></path>
+<defs>
+<lineargradient id="chartGradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="theme('colors.primary')" stop-opacity="1"></stop>
+<stop offset="100%" stop-color="theme('colors.primary')" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<!-- Y-Axis labels -->
+<div class="absolute left-[-40px] top-0 h-full flex flex-col justify-between py-4 text-[10px] font-body-md text-outline">
+<span>$2360</span>
+<span>$2340</span>
+<span>$2320</span>
+</div>
+<!-- X-Axis labels -->
+<div class="absolute bottom-[-24px] left-0 w-full flex justify-between px-4 text-[10px] font-body-md text-outline uppercase tracking-wider">
+<span>Mon</span>
+<span>Wed</span>
+<span>Fri</span>
+<span>Today</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Gallery & Filters -->
+<section class="py-margin-mobile md:py-margin-desktop px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Filters -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 gap-6 pb-6 border-b border-subtle">
+<div class="flex flex-wrap gap-4">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Weight:</span>
+<select class="bg-transparent border-b border-outline-variant font-body-md text-body-md py-1 pr-6 focus:ring-0 focus:border-primary">
+<option>All Weights</option>
+<option>1 oz</option>
+<option>10 oz</option>
+<option>1 kg</option>
+</select>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Mint:</span>
+<select class="bg-transparent border-b border-outline-variant font-body-md text-body-md py-1 pr-6 focus:ring-0 focus:border-primary">
+<option>All Mints</option>
+<option>PAMP Suisse</option>
+<option>Valcambi</option>
+<option>Royal Canadian Mint</option>
+</select>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-body-md text-body-md text-on-surface-variant">Showing 12 Investment Pieces</span>
+</div>
+</div>
+<!-- Investment Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<article class="bg-surface-container-lowest whisper-shadow border border-surface-container-high rounded-lg overflow-hidden group cursor-pointer hover:border-outline-variant transition-colors">
+<div class="h-64 bg-surface flex items-center justify-center p-8 relative">
+<img class="w-full h-full object-contain mix-blend-multiply filter contrast-125" data-alt="A macro studio photograph of a pristine 1oz PAMP Suisse Fortuna gold bar resting horizontally on a warm ivory textured surface. The lighting is soft and cinematic, emphasizing the intricate details of the Lady Fortuna engraving and the lustrous, deep gold color. The aesthetic is clean, minimalist, and exudes quiet luxury, consistent with a high-end horology or fine jewelry brand presentation. Shot from a slight top-down angle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsXPmn8xFxm_fzqA7LlrrIxI-hUTSQqnxO4VXz6x8-ZSS8fr5sk5f46JS6QkDDWZCNJgf9R2onrW5tWLF9L6_3RItLbMJHU0CNkqjO3qlylk7FgGa3M_FQ-I8YzbIue_vHY3cKCzsoWn2mZZ2ARTCt97VPgpVvhwqswNzbNMzpKRQwr5ukHZ-5gKoJ9bv-YI62cO4aqdmgVrLzr7oBul6csx3ivK-gEo61gtCIOhF9zIntw8HQHzD3j6PsNlMyHbcWTQpBe-TxPb4U"/>
+<span class="absolute top-4 left-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest border border-outline-variant px-2 py-1 rounded">.9999 Pure</span>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-1">1 oz PAMP Suisse Fortuna</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Cast Gold Bar in Assay</p>
+</div>
+<!-- Financial Breakdown -->
+<div class="border-t border-b border-subtle py-4 space-y-2">
+<div class="flex justify-between font-body-md text-body-md">
+<span class="text-on-surface-variant">Spot Price</span>
+<span>$2,345.60</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md">
+<span class="text-on-surface-variant">Dealer Premium (2.1%)</span>
+<span>+$49.25</span>
+</div>
+<div class="flex justify-between font-body-lg text-body-lg font-semibold pt-2 border-t border-dashed border-subtle">
+<span>Final Price</span>
+<span class="text-primary">$2,394.85</span>
+</div>
+</div>
+<button class="w-full bg-secondary hover:bg-secondary/90 text-on-secondary font-label-sm text-label-sm uppercase tracking-widest py-4 rounded transition-colors mt-2">
+                            Add to Portfolio
+                        </button>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-lowest whisper-shadow border border-surface-container-high rounded-lg overflow-hidden group cursor-pointer hover:border-outline-variant transition-colors">
+<div class="h-64 bg-surface flex items-center justify-center p-8 relative">
+<img class="w-full h-full object-contain mix-blend-multiply filter contrast-125" data-alt="A highly detailed studio shot of a 10oz Valcambi cast gold bar on a smooth, warm white marble background. The lighting highlights the rough, authentic texture of the cast bar and the stamped logo and serial number. The visual style is museum-curatorial, with vast negative space framing the object. The color palette emphasizes the rich yellow-gold against the neutral, quiet luxury background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-5Y263vq0rgHAHjZvSxaLZCdZeajmyTTuf0Zm37Ons5Ypx6FHlLiT35Zzaf1egCiFh-Q4BwhYmBhGd-2SdsJn17Pg46g3qLLbq3JYpC-XkuaaHUeWppGiliW0QTKWQzIvQxcs8OFnE9r4WbW9qEO5IDukN1icme0A3tvIxZLjNDNV9tmcMfMmAlIlbnb4fVGjNO0uXjBedOSkoHdOC783KskwLLDly-PABuPz2w5wrXQBRe6-hJAXYRQ94ztBWrjmANq15w9wwd5D"/>
+<span class="absolute top-4 left-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest border border-outline-variant px-2 py-1 rounded">.9999 Pure</span>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-1">10 oz Valcambi Cast Bar</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Swiss Minted, with Certificate</p>
+</div>
+<!-- Financial Breakdown -->
+<div class="border-t border-b border-subtle py-4 space-y-2">
+<div class="flex justify-between font-body-md text-body-md">
+<span class="text-on-surface-variant">Spot Price (10 oz)</span>
+<span>$23,456.00</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md">
+<span class="text-on-surface-variant">Dealer Premium (1.8%)</span>
+<span>+$422.20</span>
+</div>
+<div class="flex justify-between font-body-lg text-body-lg font-semibold pt-2 border-t border-dashed border-subtle">
+<span>Final Price</span>
+<span class="text-primary">$23,878.20</span>
+</div>
+</div>
+<button class="w-full bg-secondary hover:bg-secondary/90 text-on-secondary font-label-sm text-label-sm uppercase tracking-widest py-4 rounded transition-colors mt-2">
+                            Add to Portfolio
+                        </button>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-container-lowest whisper-shadow border border-surface-container-high rounded-lg overflow-hidden group cursor-pointer hover:border-outline-variant transition-colors">
+<div class="h-64 bg-surface flex items-center justify-center p-8 relative">
+<img class="w-full h-full object-contain mix-blend-multiply filter contrast-125" data-alt="A sharp, macro focus image of a 1oz Canadian Maple Leaf gold coin resting flat on a dark charcoal-colored slate surface, providing high contrast to the brilliant gold. The lighting catches the micro-engraved security features and the iconic maple leaf design. The mood is secure, stable, and prestigious, fitting for a serious financial investment presentation in a modern-classic minimalist style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSH-vyjJi4OyzeeQ5noOmxDcwIAmqaNwD1kcDGCxECDX48wHwjjFWHE45UJNwJM7_XVTjguuEW5mlYh1P0bqms5pU1fLnyBpmJ7NPkfNGMftQG8U8E_fUXjs9gl8cvBvHSEx9r3WaCkzg9_tLKX1uX9gDBw9WOxHRSslGkHMT6KPk7wImbwr2xR1ydglcXs15mozSYupCje2nWE3OBwi1n1eaXqxopfrX3DtV_JKP-CL5q5-GOvrdLT8CJgu3_9FSG9cWqCST1JrNg"/>
+<span class="absolute top-4 left-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest border border-outline-variant px-2 py-1 rounded">.9999 Pure</span>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-1">1 oz Canadian Maple Leaf</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">2024 Issue Gold Coin</p>
+</div>
+<!-- Financial Breakdown -->
+<div class="border-t border-b border-subtle py-4 space-y-2">
+<div class="flex justify-between font-body-md text-body-md">
+<span class="text-on-surface-variant">Spot Price</span>
+<span>$2,345.60</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md">
+<span class="text-on-surface-variant">Dealer Premium (2.5%)</span>
+<span>+$58.64</span>
+</div>
+<div class="flex justify-between font-body-lg text-body-lg font-semibold pt-2 border-t border-dashed border-subtle">
+<span>Final Price</span>
+<span class="text-primary">$2,404.24</span>
+</div>
+</div>
+<button class="w-full bg-secondary hover:bg-secondary/90 text-on-secondary font-label-sm text-label-sm uppercase tracking-widest py-4 rounded transition-colors mt-2">
+                            Add to Portfolio
+                        </button>
+</div>
+</article>
+</div>
+</section>
+<!-- Information / Editorial Section (Asymmetric split) -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface-container-low border-y border-subtle">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Left Column (5 cols): Beginner Guide -->
+<div class="lg:col-span-5 space-y-8">
+<span class="font-section-title text-section-title text-primary uppercase border-b border-primary pb-2 inline-block">Guidance</span>
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background">The Intelligent Approach to Physical Gold.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        Physical gold represents tangible wealth, free from counterparty risk. For beginners, we advocate a strategic allocation focusing on highly liquid, globally recognized sovereign coins and assay-certified bars.
+                    </p>
+<ul class="space-y-4 pt-4 border-t border-subtle">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">verified_user</span>
+<div>
+<strong class="font-body-md text-body-md text-on-background block mb-1">Verify Certification</strong>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm block">Ensure items carry LBMA Good Delivery status or equivalent assay cards.</span>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary mt-1">balance</span>
+<div>
+<strong class="font-body-md text-body-md text-on-background block mb-1">Understand Premiums</strong>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm block">Smaller fractional weights carry higher manufacturing premiums. 1oz is standard.</span>
+</div>
+</li>
+</ul>
+<a class="inline-block mt-4 font-label-sm text-label-sm uppercase tracking-widest text-primary border-b border-primary pb-1 hover:text-primary-container transition-colors" href="#">Read Full Guide</a>
+</div>
+<!-- Right Column (7 cols): Logistics Bento Grid -->
+<div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Storage Card -->
+<div class="bg-surface-bright border border-subtle p-8 rounded-lg flex flex-col h-full hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl mb-6">assured_workload</span>
+<h3 class="font-headline-md text-headline-md text-on-background mb-4">Vaulted Storage</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                            Fully allocated, segregated storage in audited Zurich and Singapore vaults. Insured via Lloyd's of London.
+                        </p>
+<div class="text-sm font-body-md text-on-surface-variant border-t border-subtle pt-4">
+                            Fee: 0.12% per annum, billed quarterly.
+                        </div>
+</div>
+<!-- Delivery Card -->
+<div class="bg-surface-bright border border-subtle p-8 rounded-lg flex flex-col h-full hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl mb-6">local_shipping</span>
+<h3 class="font-headline-md text-headline-md text-on-background mb-4">Secure Delivery</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">
+                            Discreet, fully insured overnight transit via specialized armored couriers directly to your verified address.
+                        </p>
+<div class="text-sm font-body-md text-on-surface-variant border-t border-subtle pt-4">
+                            Complimentary on orders over $10,000.
+                        </div>
+</div>
+<!-- Buy-Back Card (Full width span in grid) -->
+<div class="bg-surface border border-subtle p-8 rounded-lg md:col-span-2 flex flex-col md:flex-row items-center gap-8 hover:border-primary transition-colors">
+<div class="flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-background mb-2">Buy-Back Guarantee</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                We maintain a two-way market. Sell back your Aurelia Gold purchased assets anytime at guaranteed spot-linked prices. Transparent, immediate liquidity when you require it.
+                            </p>
+</div>
+<button class="whitespace-nowrap px-8 py-3 border border-outline hover:border-primary text-on-background hover:text-primary font-label-sm text-label-sm uppercase tracking-widest rounded transition-all">
+                             View Buy-Back Rates
+                         </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface w-full mt-auto">
+<div class="grid grid-cols-2 md:grid-cols-5 gap-gutter py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Brand Column -->
+<div class="col-span-2 md:col-span-2 mb-8 md:mb-0 pr-8">
+<div class="font-headline-md text-headline-md text-primary mb-6">
+                    AURELIA GOLD
+                </div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+                    Curators of fine investment-grade bullion and exquisite heirloom jewelry. Operating globally with absolute discretion and integrity.
+                </p>
+</div>
+<!-- Links Columns -->
+<div class="flex flex-col space-y-4">
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-on-background mb-2">Explore</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300 ease-in-out" href="#">Shop</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300 ease-in-out" href="#">Services</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-on-background mb-2">Support</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300 ease-in-out" href="#">Customer Care</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300 ease-in-out" href="#">Company</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-label-sm text-label-sm uppercase tracking-widest text-on-background mb-2">Terms</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-all duration-300 ease-in-out" href="#">Legal</a>
+</div>
+</div>
+<!-- Copyright Banner -->
+<div class="border-t border-outline-variant py-6 px-margin-mobile md:px-margin-desktop text-center">
+<span class="font-body-md text-body-md text-on-surface-variant">© 2024 Aurelia Gold International. All Rights Reserved.</span>
+</div>
+</footer>
+</body></html>

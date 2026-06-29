@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact &amp; Concierge | AURELIA GOLD</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#e6e2d9",
+                    "surface-container-low": "#faf2ed",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#1d1b18",
+                    "surface-dim": "#e0d9d4",
+                    "on-secondary-fixed-variant": "#494642",
+                    "tertiary": "#605e58",
+                    "on-tertiary-fixed-variant": "#484740",
+                    "outline": "#7f7667",
+                    "inverse-surface": "#33302d",
+                    "surface": "#fff8f4",
+                    "error-container": "#ffdad6",
+                    "secondary-container": "#e5dfd9",
+                    "on-tertiary-container": "#31302a",
+                    "on-primary-fixed-variant": "#5d4200",
+                    "on-background": "#1e1b19",
+                    "secondary": "#615e5a",
+                    "on-secondary-container": "#66625e",
+                    "on-primary-fixed": "#261900",
+                    "primary": "#785a16",
+                    "primary-container": "#b6924a",
+                    "on-surface-variant": "#4e4638",
+                    "inverse-primary": "#e9c174",
+                    "surface-tint": "#785a16",
+                    "tertiary-fixed-dim": "#c9c6be",
+                    "primary-fixed": "#ffdea4",
+                    "surface-bright": "#fff8f4",
+                    "secondary-fixed": "#e8e1dc",
+                    "surface-container-high": "#eee7e2",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#402c00",
+                    "surface-container-highest": "#e8e1dd",
+                    "on-tertiary-fixed": "#1c1c16",
+                    "background": "#fff8f4",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#e9c174",
+                    "on-surface": "#1e1b19",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed-dim": "#cbc5c0",
+                    "outline-variant": "#d1c5b3",
+                    "tertiary-container": "#9a978f",
+                    "on-secondary": "#ffffff",
+                    "surface-container": "#f4ece8",
+                    "surface-variant": "#e8e1dd",
+                    "inverse-on-surface": "#f7efeb",
+                    "on-primary": "#ffffff",
+                    "error": "#ba1a1a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "section-gap": "120px",
+                    "unit": "8px",
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["EB Garamond"],
+                    "headline-md": ["EB Garamond"],
+                    "display-lg": ["EB Garamond"],
+                    "body-md": ["Manrope"],
+                    "label-md": ["Manrope"],
+                    "display-lg-mobile": ["EB Garamond"],
+                    "body-lg": ["Manrope"],
+                    "label-caps": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        ::selection {
+            background-color: #ffdea4;
+            color: #261900;
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #785a16;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+<!-- Top Navigation Bar -->
+<header class="w-full top-0 sticky bg-surface dark:bg-surface border-b border-outline-variant/30 z-50">
+<nav class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 w-full max-w-container-max mx-auto">
+<div class="hidden md:flex gap-8">
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed hover:text-on-surface transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Collections</a>
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed hover:text-on-surface transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Bespoke</a>
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed hover:text-on-surface transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Engagement</a>
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed hover:text-on-surface transition-colors duration-300 cursor-pointer active:opacity-70" href="#">Wedding</a>
+</div>
+<a class="font-headline-md text-headline-md tracking-widest text-on-surface dark:text-on-surface uppercase" href="/">AURELIA GOLD</a>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-secondary hover:text-on-surface transition-colors">search</button>
+<button class="material-symbols-outlined text-secondary hover:text-on-surface transition-colors">person</button>
+<button class="material-symbols-outlined text-secondary hover:text-on-surface transition-colors">shopping_bag</button>
+</div>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<!-- Header Section -->
+<div class="text-center mb-24 max-w-2xl mx-auto">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-6 text-on-surface">Concierge</h1>
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed">
+                Whether seeking a private viewing in our flagships or inquiring about our atelier services, our concierge team is dedicated to providing an experience as enduring as our jewelry.
+            </p>
+</div>
+<!-- Main Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Flagships & Locations -->
+<div class="lg:col-span-5 space-y-16">
+<!-- Mayfair Flagship -->
+<section>
+<div class="mb-8 overflow-hidden group">
+<div class="w-full aspect-[16/9] grayscale hover:grayscale-0 transition-all duration-700 ease-out" data-alt="A sophisticated, minimalist storefront of a high-end jewelry boutique in London Mayfair. The architecture features clean stone lines and a large glass window showcasing a single, exquisite gold necklace on a velvet bust. The lighting is warm and inviting, reflecting the quiet luxury aesthetic of the brand with a palette of warm ivory and deep charcoal." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAWOko3lWRtvHlihskmb_fXgq1poci6EsqGki1UpWNPXaC0gJFRGbyj-7lGFX61FFFyzaeO5Y4h0XrnGYkIVhYRajOIlvvyzkqGQ8tcbo2rj10gitYApUqngWgZ4jPGa8lDa7xzcIiDrdrOHCE4luiOe2XTM8VLk46Tc3-JIWx2-dc2blHfO7ZvWExUzYRKgoOnVsSKxoOfZP_S6g7KOCOOrW7eemldMNCnDgOqLvyEExjN70JnwGZPX5DeZYbj7qreM_WCIvY7-qAP')"></div>
+</div>
+<h2 class="font-label-caps text-label-caps text-primary mb-4">London Flagship</h2>
+<h3 class="font-headline-sm text-headline-sm mb-4">Mayfair House</h3>
+<address class="not-italic font-body-md text-body-md text-secondary space-y-2 mb-6">
+<p>12 Bruton Street, Mayfair</p>
+<p>London W1J 6QA, United Kingdom</p>
+<p class="pt-4">+44 (0) 20 7946 0123</p>
+<p>concierge.london@aureliagold.com</p>
+</address>
+<a class="inline-flex items-center gap-2 font-label-caps text-label-caps text-on-surface hover:text-primary transition-colors border-b border-outline-variant pb-1" href="#map-london">
+                        View on Map <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</section>
+<hr class="border-outline-variant/30"/>
+<!-- Paris Flagship -->
+<section>
+<div class="mb-8 overflow-hidden group">
+<div class="w-full aspect-[16/9] grayscale hover:grayscale-0 transition-all duration-700 ease-out" data-alt="The elegant exterior of a Parisian atelier located in Place Vendôme. Classic Haussmann-style architecture with ornate ironwork balconies. The boutique entrance is discreet and prestigious, characterized by a refined warm-toned limestone facade and soft, high-key ambient lighting that emphasizes the timeless craft of fine jewelry." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDQrNqXRhEcIuim0bDN5gNpkVC8tJFOxsdPPeUeVlBitE_2JPm4v6Wcr9QjRfZ0LKMnw2Yf2ew9pyezuRbUdmrhW6_Q1p6NVFKJYFHu_KZtvU7GoQIzgi4-5r8t1vkfEJDoWBEdFDRjeaflxJp-LYv9OMgv4QTdZJ2MOziSZcoMWfHPUYslPyw3TB6mzgsQ3kscrBpkUFWs_j-apgSl1INlpLQBgoh_CVWLafWYiQxWf-YnGCu1O1muFaOcgxgJsiZeHfrDd8VeMSRo')"></div>
+</div>
+<h2 class="font-label-caps text-label-caps text-primary mb-4">Paris Atelier</h2>
+<h3 class="font-headline-sm text-headline-sm mb-4">Place Vendôme</h3>
+<address class="not-italic font-body-md text-body-md text-secondary space-y-2 mb-6">
+<p>26 Place Vendôme</p>
+<p>75001 Paris, France</p>
+<p class="pt-4">+33 (0) 1 42 61 58 12</p>
+<p>concierge.paris@aureliagold.com</p>
+</address>
+<a class="inline-flex items-center gap-2 font-label-caps text-label-caps text-on-surface hover:text-primary transition-colors border-b border-outline-variant pb-1" href="#map-paris">
+                        View on Map <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</section>
+</div>
+<!-- Right Column: Inquiry Form -->
+<div class="lg:col-start-7 lg:col-span-6 bg-surface-container-low p-8 md:p-16">
+<h3 class="font-headline-md text-headline-md mb-8">Personal Inquiry</h3>
+<form class="space-y-10">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Name -->
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps mb-2 text-secondary" for="name">Full Name</label>
+<input class="bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-2 px-0 focus:ring-0 placeholder:text-secondary/30 font-body-md" id="name" name="name" placeholder="Evelyn Thorne" type="text"/>
+</div>
+<!-- Email -->
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps mb-2 text-secondary" for="email">Email Address</label>
+<input class="bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-2 px-0 focus:ring-0 placeholder:text-secondary/30 font-body-md" id="email" name="email" placeholder="evelyn@example.com" type="email"/>
+</div>
+</div>
+<!-- Interest Type -->
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps mb-4 text-secondary">Nature of Inquiry</label>
+<div class="flex flex-wrap gap-4">
+<label class="cursor-pointer group">
+<input class="hidden peer" name="inquiry_type" type="radio" value="viewing"/>
+<div class="px-6 py-3 border border-outline-variant text-label-caps font-label-caps peer-checked:bg-on-surface peer-checked:text-surface transition-all">Private Viewing</div>
+</label>
+<label class="cursor-pointer group">
+<input class="hidden peer" name="inquiry_type" type="radio" value="bespoke"/>
+<div class="px-6 py-3 border border-outline-variant text-label-caps font-label-caps peer-checked:bg-on-surface peer-checked:text-surface transition-all">Bespoke Commission</div>
+</label>
+<label class="cursor-pointer group">
+<input class="hidden peer" name="inquiry_type" type="radio" value="service"/>
+<div class="px-6 py-3 border border-outline-variant text-label-caps font-label-caps peer-checked:bg-on-surface peer-checked:text-surface transition-all">After-Sales Service</div>
+</label>
+</div>
+</div>
+<!-- Preferred Location -->
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps mb-2 text-secondary" for="location">Preferred Location</label>
+<select class="bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-2 px-0 focus:ring-0 font-body-md appearance-none" id="location" name="location">
+<option value="london">London (Mayfair)</option>
+<option value="paris">Paris (Place Vendôme)</option>
+<option value="digital">Digital Appointment</option>
+</select>
+</div>
+<!-- Message -->
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps mb-2 text-secondary" for="message">Message / Special Requirements</label>
+<textarea class="bg-transparent border-t-0 border-x-0 border-b border-outline-variant py-2 px-0 focus:ring-0 placeholder:text-secondary/30 font-body-md resize-none" id="message" name="message" placeholder="How can our concierge assist you?" rows="4"></textarea>
+</div>
+<!-- CTA -->
+<div class="pt-6">
+<button class="w-full bg-on-surface text-surface py-5 px-8 font-label-caps text-label-caps tracking-[0.2em] uppercase hover:bg-primary transition-colors duration-300" type="submit">
+                            Submit Inquiry
+                        </button>
+<p class="mt-6 font-label-caps text-[10px] text-secondary text-center leading-relaxed">
+                            By submitting this form, you agree to our Privacy Policy and consent to AURELIA GOLD contacting you regarding your inquiry.
+                        </p>
+</div>
+</form>
+</div>
+</div>
+<!-- Map Section -->
+<section class="mt-section-gap grid grid-cols-1 md:grid-cols-2 gap-px bg-outline-variant/30">
+<div class="h-[400px] bg-surface-container flex items-center justify-center relative overflow-hidden" id="map-london">
+<div class="absolute inset-0 grayscale opacity-40 mix-blend-multiply" data-location="London" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAXrUfOq_b1b-URuwnxx1rYNoqPhJggAa6cbu3kMLkldFHBYUrUMtvqMXFLH7XWWrxySZ0K7PaH145frV4TPd3bJtn0MXnjVRCGLl5zifQ7vbzsCbSG_RPZXWsjpUUbulXj08xzrT-MNz1q0tjb7qnssKRBioyzYQesnbjk9M_lvkL1i6xcDB8hd67piFGmP5Om2yMNnQ-QF2TS0ge_HsLizciIcQiPGFwCXbMTBheeaOk-1VqMRxEP9JffQ0fkvdtYgA46cMoCv1TE')"></div>
+<div class="relative z-10 text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-2">location_on</span>
+<p class="font-label-caps text-label-caps text-on-surface">London Flagship</p>
+</div>
+</div>
+<div class="h-[400px] bg-surface-container flex items-center justify-center relative overflow-hidden" id="map-paris">
+<div class="absolute inset-0 grayscale opacity-40 mix-blend-multiply" data-location="Paris" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD9slq5Mb_KLzrDp6qt-T9RwmKRp0nSuYbcMj1e4P7vWc8Xth-TWHOQSiujP1pGyRmxTLFyC4FtbyfFJTCDIjhwcIMERRY0Uf9jqG7PsB7bTYir-_32uwE8C8-ndKN3TAl2WSx9UiJF8Tug3YCbZT-bYqIPi0OfKd7MAZvkASbSxZgZWzy4S48rbP5cZ-nkWK2WU2ONhY56rT2_HbBNn5SWF4Anvg9QoizwG3oiwX7Xe7mhsfRzzGtpso4RljHS-Uf5HNwO87TU5sRt')"></div>
+<div class="relative z-10 text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-2">location_on</span>
+<p class="font-label-caps text-label-caps text-on-surface">Paris Atelier</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface dark:bg-surface border-t border-outline-variant/30">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-24 max-w-container-max mx-auto">
+<div class="col-span-2 md:col-span-1 flex flex-col justify-between h-full">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-8">AURELIA GOLD</h4>
+</div>
+<p class="font-label-caps text-[10px] text-secondary">© 2024 AURELIA GOLD. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="space-y-4">
+<h5 class="font-label-caps text-label-caps text-on-surface mb-6">Collections</h5>
+<ul class="space-y-3 font-body-md text-body-md text-secondary">
+<li><a class="hover:text-primary transition-colors" href="#">The Aurora Series</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Bespoke Archive</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Bridal</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">High Jewelry</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h5 class="font-label-caps text-label-caps text-on-surface mb-6">Services</h5>
+<ul class="space-y-3 font-body-md text-body-md text-secondary">
+<li><a class="hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Aftercare &amp; Repairs</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Private Viewings</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Gift Concierge</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h5 class="font-label-caps text-label-caps text-on-surface mb-6">The House</h5>
+<ul class="space-y-3 font-body-md text-body-md text-secondary">
+<li><a class="hover:text-primary transition-colors" href="#">Atelier Story</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Sustainability</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for form labels and radio buttons
+        const radioGroups = document.querySelectorAll('input[type="radio"]');
+        radioGroups.forEach(radio => {
+            radio.addEventListener('change', (e) => {
+                // Potential for adding more logic here, like updating UI based on selection
+                console.log(`Inquiry type changed to: ${e.target.value}`);
+            });
+        });
+
+        // Sticky header opacity change on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('bg-white/80', 'backdrop-blur-md');
+            } else {
+                header.classList.remove('bg-white/80', 'backdrop-blur-md');
+            }
+        });
+    </script>
+</body></html>
